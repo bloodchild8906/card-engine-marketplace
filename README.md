@@ -2,6 +2,12 @@
 
 Themes, project templates and plugins for Card Engine Studio.
 
+## Submit and review
+
+[Upload a package](docs/upload.md) / [Contribution checklist](CONTRIBUTING.md) / [Review and release process](docs/review.md)
+
+Submit themes, project templates and plugins through a pull request. Include editable source, redistribution terms and Studio test evidence.
+
 ## Use it
 
 In Studio, open the **Marketplace**, choose an item and select **Install**. If this marketplace is not listed, add `bloodchild8906/card-engine-marketplace` on the **Marketplaces** tab.
