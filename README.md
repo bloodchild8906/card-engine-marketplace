@@ -23,7 +23,7 @@ Studio installs a file only when it matches the checksum in the listing. Plugins
 - [Install and run your first report](docs/start.md)
 - [Compare all 15 themes across login, splash, homepage and palette previews](docs/themes.md)
 - [Try nine tabletop playtests with deck lists](docs/playtests.md)
-- [Use the twelve project tools](docs/tools.md)
+- [Use the twenty project tools](docs/tools.md)
 - [Build, test and contribute packages](docs/authoring.md)
 
 For a first session, create **Beacon Fleet** and run **Draw Odds**. A single Lance in the 12-card Frigate deck has a 25% chance of appearing in a three-card hand. Change its count and refresh the report to see the difference.
@@ -34,3 +34,9 @@ Try [Clockwork Cup or Sky Orchard](docs/playtests.md) for a two-player draft, [R
 
 - [Compare edits](docs/tools.md#review-changes-before-release) with Change Log, Name Collisions and Stat Efficiency.
 - [Test a deck](docs/tools.md#test-a-deck-before-export) with Hand Tester, Type Odds and Copy Limits.
+
+## Research and production tools
+
+- [Design a playtest](docs/tools.md#design-a-playtest) with Seat Crossover, Match Sample Size and Draw Diversity.
+- [Compare designs](docs/tools.md#compare-designs) with Dominance Review, Deck Distance and Keyword Miner.
+- [Plan physical stock](docs/tools.md#plan-physical-stock) with Shared Collection and Sleeve Budget.

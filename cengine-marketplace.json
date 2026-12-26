@@ -144,6 +144,26 @@
       ]
     },
     {
+      "id": "deck-distance",
+      "name": "Deck Distance",
+      "type": "plugin",
+      "version": "1.0.0",
+      "author": "Marketplace Toolkit",
+      "description": "Rank deck pairs by copy-weighted Jaccard similarity. A higher percentage means more similar lists.",
+      "file": "plugins/deck-distance.cengine-plugin",
+      "size": 2272,
+      "sha256": "2a968c6c8eb3acb37dbda4cd9e9ece2ea5b22880d91a804235f4f4b893797c7a",
+      "tags": [
+        "csv",
+        "deck",
+        "distance"
+      ],
+      "permissions": [
+        "project:read",
+        "file:save"
+      ]
+    },
+    {
       "id": "deck-overlap",
       "name": "Deck Overlap",
       "type": "plugin",
@@ -199,6 +219,26 @@
       "preview": "previews/deep-orbit-screens.jpg"
     },
     {
+      "id": "dominance-review",
+      "name": "Dominance Review",
+      "type": "plugin",
+      "version": "1.0.0",
+      "author": "Marketplace Toolkit",
+      "description": "Find same-type alternatives with lower or equal cost and equal or higher numeric stats. Check abilities manually.",
+      "file": "plugins/dominance-review.cengine-plugin",
+      "size": 2368,
+      "sha256": "eeddec7f258a191e8fd089a2524e190c957643e4d868390c804543ac4ba238bf",
+      "tags": [
+        "csv",
+        "dominance",
+        "review"
+      ],
+      "permissions": [
+        "project:read",
+        "file:save"
+      ]
+    },
+    {
       "id": "draft-paper",
       "name": "Draft Paper",
       "type": "theme",
@@ -213,6 +253,26 @@
         "comfortable"
       ],
       "preview": "previews/draft-paper-screens.jpg"
+    },
+    {
+      "id": "draw-diversity",
+      "name": "Draw Diversity",
+      "type": "plugin",
+      "version": "1.0.0",
+      "author": "Marketplace Toolkit",
+      "description": "Estimate unique card IDs and duplicate draws without replacement.",
+      "file": "plugins/draw-diversity.cengine-plugin",
+      "size": 2400,
+      "sha256": "1e64bb584c484f59de1ba0b4c78475b9a57d387c2e59dde7e4cfad3cefd6421e",
+      "tags": [
+        "csv",
+        "draw",
+        "diversity"
+      ],
+      "permissions": [
+        "project:read",
+        "file:save"
+      ]
     },
     {
       "id": "draw-odds",
@@ -333,6 +393,26 @@
       "preview": "previews/jade-mist-screens.jpg"
     },
     {
+      "id": "keyword-miner",
+      "name": "Keyword Miner",
+      "type": "plugin",
+      "version": "1.0.0",
+      "author": "Marketplace Toolkit",
+      "description": "Find repeated word sequences across distinct cards for possible rules keywords.",
+      "file": "plugins/keyword-miner.cengine-plugin",
+      "size": 2400,
+      "sha256": "e99a17250f0573683d94b7e52da7dc312745a9dade1a17133f64095ef565e48d",
+      "tags": [
+        "csv",
+        "keyword",
+        "miner"
+      ],
+      "permissions": [
+        "project:read",
+        "file:save"
+      ]
+    },
+    {
       "id": "lantern-watch",
       "name": "Lantern Watch",
       "type": "template",
@@ -345,6 +425,27 @@
       "tags": [
         "starter",
         "light"
+      ]
+    },
+    {
+      "id": "match-sample-size",
+      "name": "Match Sample Size",
+      "type": "plugin",
+      "version": "1.0.0",
+      "author": "Marketplace Toolkit",
+      "description": "Estimate games per deck pairing for a 95% normal approximation near a 50% win rate. Assumes independent binary outcomes.",
+      "file": "plugins/match-sample-size.cengine-plugin",
+      "size": 2314,
+      "sha256": "c288d65e1ed552beddd3eb4cf23f4ddb21c9c8dea884cb9156b63bbd0c72b228",
+      "tags": [
+        "csv",
+        "match",
+        "sample",
+        "size"
+      ],
+      "permissions": [
+        "project:read",
+        "file:save"
       ]
     },
     {
@@ -498,6 +599,46 @@
       "preview": "previews/rose-quartz-screens.jpg"
     },
     {
+      "id": "seat-crossover",
+      "name": "Seat Crossover",
+      "type": "plugin",
+      "version": "1.0.0",
+      "author": "Marketplace Toolkit",
+      "description": "Plan four games per deck pairing to separate seat and pilot effects. Record results in the CSV.",
+      "file": "plugins/seat-crossover.cengine-plugin",
+      "size": 2201,
+      "sha256": "fe8d458b6170602270247e79ad1413fa579cda62839fa8570588a72f0e7316bd",
+      "tags": [
+        "csv",
+        "seat",
+        "crossover"
+      ],
+      "permissions": [
+        "project:read",
+        "file:save"
+      ]
+    },
+    {
+      "id": "shared-collection",
+      "name": "Shared Collection",
+      "type": "plugin",
+      "version": "1.0.0",
+      "author": "Marketplace Toolkit",
+      "description": "Minimum inventory to build any chosen number of distinct decks simultaneously.",
+      "file": "plugins/shared-collection.cengine-plugin",
+      "size": 2357,
+      "sha256": "b120c6c1605beb94db2e74d6218fea9f180d943933f83e0c91005b5c8fd10404",
+      "tags": [
+        "csv",
+        "shared",
+        "collection"
+      ],
+      "permissions": [
+        "project:read",
+        "file:save"
+      ]
+    },
+    {
       "id": "signal-black",
       "name": "Signal Black",
       "type": "theme",
@@ -526,6 +667,26 @@
       "tags": [
         "starter",
         "yield"
+      ]
+    },
+    {
+      "id": "sleeve-budget",
+      "name": "Sleeve Budget",
+      "type": "plugin",
+      "version": "1.0.0",
+      "author": "Marketplace Toolkit",
+      "description": "Plan sleeve purchases by canvas size with spare stock. Confirm physical dimensions before ordering.",
+      "file": "plugins/sleeve-budget.cengine-plugin",
+      "size": 2437,
+      "sha256": "62ecc27d7952393fd1c69c144f726bf56b59ba7a456ca9043c1e781731cf0766",
+      "tags": [
+        "csv",
+        "sleeve",
+        "budget"
+      ],
+      "permissions": [
+        "project:read",
+        "file:save"
       ]
     },
     {

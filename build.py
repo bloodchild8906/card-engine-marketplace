@@ -57,6 +57,14 @@ def pack(kind,name,description,tags,payload):
     items[key]=row
 
 for name,desc,cols,empty in [
+ ('Seat Crossover','Plan four games per deck pairing to separate seat and pilot effects. Record results in the CSV.','Pair|Game|First pilot|First deck|Second pilot|Second deck|Winner|Notes','Create two decks first.'),
+ ('Shared Collection','Minimum inventory to build any chosen number of distinct decks simultaneously.','Card|ID|Required|All decks|Copies saved','Add cards to decks.'),
+ ('Deck Distance','Rank deck pairs by copy-weighted Jaccard similarity. A higher percentage means more similar lists.','Deck A|Deck B|Shared copies|Union copies|Similarity','Add two decks with cards.'),
+ ('Dominance Review','Find same-type alternatives with lower or equal cost and equal or higher numeric stats. Check abilities manually.','Type|Review|ID|Alternative|Other ID|Comparison','No dominated cards with comparable stats.'),
+ ('Keyword Miner','Find repeated word sequences across distinct cards for possible rules keywords.','Phrase|Cards|Card IDs','No repeated phrases. Try shorter sequences.'),
+ ('Match Sample Size','Estimate games per deck pairing for a 95% normal approximation near a 50% win rate. Assumes independent binary outcomes.','Deck A|Deck B|Margin (points)|A starts|B starts|Games','Create at least two decks.'),
+ ('Sleeve Budget','Plan sleeve purchases by canvas size with spare stock. Confirm physical dimensions before ordering.','Canvas px|Cards|With spares|50-packs|80-packs|100-packs','Add cards to decks.'),
+ ('Draw Diversity','Estimate unique card IDs and duplicate draws without replacement.','Deck|Draws|Distinct IDs|Expected unique|Expected repeats|Coverage','Add cards to decks.'),
  ('Change Log','Open before editing. Refresh to compare card values, types and abilities with the opening snapshot.','Card|ID|Change|Before|After','No card changes since opening.'),
  ('Hand Tester','Draw a random sample from each deck without replacement. Refresh to deal again.','Deck|Draw|Card|ID|Cost|Remaining','Add cards to a deck.'),
  ('Type Odds','Compare chances of zero, one or multiple cards of each type in a random hand.','Deck|Type|Copies|Hand|Zero|One|Two or more','Add cards to a deck.'),
@@ -72,9 +80,23 @@ for name,desc,cols,empty in [
     key=slug(name)
     script='const [nameOfTool,description,columns,empty]='+encode([name,desc,cols.split('|'),empty]).decode()+';\n'
     script+=Path('src/report.js').read_text().replace('// REPORT',Path('src',key+'.js').read_text())
-    if key in ['change-log','hand-tester','type-odds','copy-limits']:
+    if key in ('deck-distance','shared-collection','sleeve-budget'):
+        script=script.replace('  const rows=[];', '''  const rows=[];
+  const quantities=new Map();
+  for(const e of entries.filter(valid)){
+    if(!quantities.has(e.id))quantities.set(e.id,new Map());
+    const counts=quantities.get(e.id);
+    counts.set(e.deck,(counts.get(e.deck)||0)+e.count);
+  }''')
+    settings={'copy-limits':('Copy limit',4),'type-odds':('Hand size',5),'hand-tester':('Hand size',5),
+              'keyword-miner':('Words per phrase',3),'match-sample-size':('Margin in percentage points',5),
+              'sleeve-budget':('Spare percent',10),'draw-diversity':('Cards drawn',7),'shared-collection':('Concurrent decks',2)}
+    if key=='change-log' or key in settings:
+        label,default=settings.get(key,('',5))
         script=script.replace('function report({data})','function report({data},setting=5,baseline)')
-        script=script.replace('async function show(){','let baseline, setting='+('4' if key=='copy-limits' else '5')+';\nasync function show(){')
+        if key not in ('copy-limits','type-odds','hand-tester','change-log'):
+            script=script.replace('setting=5,baseline','setting='+str(default)+',baseline')
+        script=script.replace('async function show(){','let baseline, setting='+str(default)+';\nasync function show(){')
         controls="""const project=await studio.project();
     if(!baseline||baseline.project?.id!==project.project?.id)baseline=project;
     let rows=report(project,setting,baseline);
@@ -95,7 +117,7 @@ for name,desc,cols,empty in [
       setting=Number(picker.value);
       rows=report(project,setting);
       search.oninput();
-    };""".replace("SETTING","Copy limit" if key=='copy-limits' else "Hand size")
+    };""".replace("SETTING",label)
         script=script.replace('const project=await studio.project(), rows=report(project);',controls)
     style="""body{background:#101b29;color:#ecf4ff;font:15px system-ui;padding:18px}
 h1{margin:0;color:#77e3ca}p{color:#b5c8dc}button,input{font:inherit;padding:9px;margin:4px;border-radius:5px;border:1px solid #60819b}

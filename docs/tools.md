@@ -33,3 +33,27 @@ Use **Stat Efficiency** to compare cards within the same type and stat. A card w
 3. Use **Type Odds** with the same hand size. Check the Zero column for your essential type. In a four-card deck split evenly between two types, drawing two gives a 16.67% chance of missing either specified type. One and Two or more complete the distribution for that type.
 
 Both hand tools cap the draw at the deck size. They use valid positive integer counts and ignore mulligans. To see mixed results in a starter, put cards of both types in one deck. The initial starter decks each contain a single type.
+
+## Design a playtest
+
+**Seat Crossover** creates four games for each pair of decks. Two testers, A and B, each play both decks from both starting positions. Save the CSV and enter the winner and notes after each game. Repeat with fresh testers to check whether experience changes the result. Four games alone cannot establish balance.
+
+**Match Sample Size** estimates a planning target per pair. Choose a margin in percentage points. At five points the report rounds 1.96 squared times 0.25 divided by 0.05 squared up to 385 games, then balances starts at 193 per side. This is an approximate 95% interval near a 50% win rate for independent binary outcomes. Repeated games with the same testers, draws and multiple comparisons need a different analysis.
+
+**Draw Diversity** estimates how many different card IDs players see after a chosen number of draws. It adds the chance of seeing each ID at least once. Expected repeats equals cards drawn minus expected distinct IDs. Coverage compares expected distinct IDs to all IDs in the deck. Drawing stops when the deck runs out.
+
+## Compare designs
+
+**Dominance Review** finds one same-type alternative that costs no more, has no lower numeric stat and strictly improves at least one comparison. Only complete numeric records with a cost qualify. Ignore flags where higher stats are harmful or special abilities justify the difference.
+
+**Deck Distance** divides the sum of pairwise minimum copy counts by the sum of maximum counts. Two decks with counts (2,2) and (1,3) share three copies out of a union of five, giving 60% similarity. Sort through the highest matches first when trimming redundant starter lists.
+
+**Keyword Miner** finds repeated sequences of words in string fields other than name. Start at three words, then increase the length to isolate complete clauses. A phrase repeated twice on one card counts once. Review the listed IDs for non-rules fields before adopting a new keyword.
+
+## Plan physical stock
+
+**Shared Collection** calculates the smallest pool that supports any selection of up to N different decks at once. For each card it sums the N largest requirements. If three decks need 4, 3 and 1 copies, two concurrent decks need seven copies. This assumes you can redistribute cards between sessions.
+
+**Sleeve Budget** totals copies for all decks by canvas dimensions. Choose the spare percentage, then read one pack-size column. For 90 cards and 10% spares, buy two 50-packs or one 100-pack. Verify physical size and trim separately. Canvas pixels alone cannot determine sleeve fit.
+
+The inventory and draw tools ignore nonpositive or noninteger counts. Run Card Audit first.

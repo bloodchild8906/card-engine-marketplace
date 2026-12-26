@@ -76,3 +76,23 @@ async function simulate(id){
 }
 Promise.all(['change-log','copy-limits','type-odds','hand-tester'].map(simulate))
   .then(()=>console.log('Interactive report simulations passed'));
+const fixture=structuredClone(projects['beacon-fleet']);
+const [alpha,beta]=fixture.data.play.decks;
+const [x,y]=alpha.cards;
+alpha.cards=[{...x,count:2},{...y,count:2}];
+beta.cards=[{...x,count:1},{...y,count:3}];
+assert.deepEqual(reports['deck-distance'](fixture)[0].slice(2),[3,5,'60.0%']);
+assert.equal(reports['seat-crossover'](fixture).length,4);
+assert.equal(new Set(reports['seat-crossover'](fixture).map(r=>r[2]+r[3])).size,4);
+assert.deepEqual(reports['shared-collection'](fixture,1).map(r=>r[2]).sort(),[2,3]);
+assert.equal(reports['shared-collection'](fixture,2).reduce((s,r)=>s+r[4],0),0);
+assert.deepEqual(reports['match-sample-size'](fixture,5)[0].slice(3),[193,193,386]);
+assert.deepEqual(reports['sleeve-budget'](fixture,10)[0].slice(1),[8,9,1,1,1]);
+assert.deepEqual(reports['draw-diversity'](fixture,2)[0].slice(3),['1.67','0.33','83.3%']);
+const [left,right]=fixture.data.cards.cards;
+left.values.rules='Draw one card. Draw one card.';
+right.values.rules='Then draw one card!';
+assert.equal(reports['keyword-miner'](fixture,3).find(r=>r[0]==='draw one card')[1],2);
+right.values.cost=left.values.cost;
+assert.ok(reports['dominance-review'](fixture).some(r=>r[2]===left.id&&r[4]===right.id));
+console.log('Eight additional plugin fixtures passed');

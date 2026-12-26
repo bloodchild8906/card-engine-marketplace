@@ -12,7 +12,7 @@ python verify.py
 git diff --stat
 ~~~
 
-The builder uses the original Copper Table and Harvest Market packages as schema examples. Keep those files available. The index command reads the packages through Studio's parsers and sorts the catalog. Verification checks listed sizes, digests, previews and archive integrity, then runs the twelve report functions against the packaged projects.
+The builder uses the original Copper Table and Harvest Market packages as schema examples. Keep those files available. The index command reads the packages through Studio's parsers and sorts the catalog. Verification checks listed sizes, digests, previews and archive integrity, then runs the twenty report functions against the packaged projects.
 
 ## Add a report
 
