@@ -17,3 +17,19 @@ Each report runs on demand. Refresh after editing a project. The filter searches
 ## Prepare localization
 
 **Translation Sheet** exports nonempty, nonnumeric string values, including category labels and possible internal identifiers. Filter by field, review the source text and give the CSV to your translator. Length counts JavaScript UTF-16 units. Enter translations in Studio using the ID and field columns. The plugin does not import translations. Spreadsheet-sensitive cells may begin with a protective apostrophe.
+
+## Review changes before release
+
+Open **Change Log** before editing and keep its window open. Change a card, save the project and press Refresh. Each changed value has a separate row. Renaming a card preserves its ID, while replacing its ID produces a removal and an addition. Export the CSV before resetting. Reset uses the last displayed project snapshot, so refresh first. Closing the window loses the baseline. The tool compares card values, type assignments and ability data only. It does not track decks, layout edits or intermediate saves.
+
+Run **Name Collisions** to catch names such as "Blue Moon" and "blue  moon". The report folds case, normalizes Unicode and collapses whitespace. Check the IDs before deciding whether two printings are intentional.
+
+Use **Stat Efficiency** to compare cards within the same type and stat. A card with six Hull at cost four scores 1.500 Hull per cost. Zero or negative costs are excluded. Lower values may be desirable for penalties. Abilities and synergies still need playtesting.
+
+## Test a deck before export
+
+1. Open **Copy Limits**. Set the maximum from 1 to 30. Entries with the same ID are summed within each deck. A five-copy card at a limit of four appears with one excess copy. Use Card Audit first to spot invalid counts.
+2. Open **Hand Tester**. Choose a hand size from 1 to 30. The tool randomly draws from each deck without replacement. Changing size or refreshing deals a new hand. Save an interesting deal to CSV before refreshing.
+3. Use **Type Odds** with the same hand size. Check the Zero column for your essential type. In a four-card deck split evenly between two types, drawing two gives a 16.67% chance of missing either specified type. One and Two or more complete the distribution for that type.
+
+Both hand tools cap the draw at the deck size. They use valid positive integer counts and ignore mulligans. To see mixed results in a starter, put cards of both types in one deck. The initial starter decks each contain a single type.

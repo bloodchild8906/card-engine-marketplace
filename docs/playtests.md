@@ -62,6 +62,66 @@ Play solo. Draw three lamps and reveal a spirit. Spend up to five oil to match o
 | Shade | Spirit | 3 | 6 | 3 |
 | Dusk | Spirit | 4 | 8 | 2 |
 
+## Reef Rescue
+
+Cooperate for four rounds. Reveal two of each type and spend six energy to plant one coral on one reef. Discard the display each round. Reach 32 Shelter together.
+
+| Card | Type | Cost | Shelter | Copies |
+|---|---|---:|---:|---:|
+| Fan | Coral | 1 | 1 | 4 |
+| Brain | Coral | 2 | 3 | 3 |
+| Stag | Coral | 3 | 5 | 3 |
+| Star | Coral | 4 | 7 | 2 |
+| Cove | Reef | 1 | 2 | 3 |
+| Shoal | Reef | 2 | 3 | 4 |
+| Bank | Reef | 3 | 4 | 3 |
+| Shelf | Reef | 5 | 8 | 2 |
+
+## Clockwork Cup
+
+Deal each racer three motors and three frames. Build one pair for at most seven credits. Compare Speed, discard the pair and race again with the remaining parts. An illegal build scores zero.
+
+| Card | Type | Cost | Speed | Copies |
+|---|---|---:|---:|---:|
+| Axle | Motor | 1 | 1 | 2 |
+| Coil | Motor | 2 | 3 | 4 |
+| Gear | Motor | 3 | 5 | 4 |
+| Rotor | Motor | 5 | 9 | 2 |
+| Buggy | Frame | 1 | 2 | 3 |
+| Trike | Frame | 2 | 4 | 3 |
+| Kart | Frame | 4 | 7 | 4 |
+| Coupe | Frame | 6 | 9 | 2 |
+
+## Night Courier
+
+Reveal three cards of each kind. Alternate claiming one parcel and one route. Spend up to six time per delivery. Refill after each trip. Compare Reward after four trips each.
+
+| Card | Type | Cost | Reward | Copies |
+|---|---|---:|---:|---:|
+| Letter | Parcel | 1 | 2 | 4 |
+| Crate | Parcel | 2 | 4 | 3 |
+| Chest | Parcel | 4 | 8 | 3 |
+| Vault | Parcel | 5 | 9 | 2 |
+| Lane | Route | 1 | 1 | 3 |
+| Canal | Route | 2 | 3 | 3 |
+| Rail | Route | 3 | 6 | 3 |
+| Tunnel | Route | 4 | 8 | 3 |
+
+## Sky Orchard
+
+Give each player five seeds and reveal four shared clouds. Alternate pairing a seed with one available cloud for at most six water. Score Yield from both. Pass if blocked. End after two turns each.
+
+| Card | Type | Cost | Yield | Copies |
+|---|---|---:|---:|---:|
+| Moss | Seed | 1 | 1 | 5 |
+| Vine | Seed | 2 | 4 | 2 |
+| Palm | Seed | 3 | 6 | 3 |
+| Cedar | Seed | 5 | 9 | 2 |
+| Dew | Cloud | 1 | 2 | 4 |
+| Rain | Cloud | 2 | 3 | 4 |
+| Fog | Cloud | 3 | 5 | 2 |
+| Storm | Cloud | 4 | 8 | 2 |
+
 ## Ink Exchange
 
 Draft four cards each from a mixed display of eight. Publish one print with one dye for a combined Cost of six or less. Highest Prestige wins.

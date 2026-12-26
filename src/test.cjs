@@ -25,3 +25,54 @@ assert.equal(reports['card-audit'](p).length,3);
 const csv=new Function(scripts['print-list'].split('function csv')[1].split('async function show')[0].replace(/^/,'return function csv'))();
 assert.equal(csv([['=1','a"b']]),'"\'=1","a""b"\r\n');
 console.log('Report checks passed');
+const sample=structuredClone(projects['clockwork-cup']);
+const [motor,frame]=sample.data.play.decks;
+motor.cards=[{...motor.cards[0],count:2},{...frame.cards[0],count:2}];
+sample.data.play.decks=[motor];
+const odds=reports['type-odds'](sample,2);
+assert.deepEqual(odds[0].slice(4),['16.67%','66.67%','16.67%']);
+assert.deepEqual(reports['type-odds'](sample,30)[0].slice(3),[4,'0.00%','0.00%','100.00%']);
+const dealt=reports['hand-tester'](sample,30);
+assert.equal(dealt.length,4);
+assert.equal(dealt.filter(row=>row[3]===motor.cards[0].id).length,2);
+motor.cards.push({...motor.cards[0],count:3});
+assert.equal(reports['copy-limits'](sample,4)[0][4],1);
+assert.equal(reports['stat-efficiency'](sample).length,8);
+const saved=structuredClone(sample);
+sample.data.cards.cards[1].values.name='  AXLE ';
+assert.equal(reports['name-collisions'](sample).length,2);
+assert.equal(reports['change-log'](sample,5,saved)[0][2],'values.name');
+
+async function simulate(id){
+  const elements=[];
+  const app={replaceChildren(){elements.length=0},append(){}};
+  const document={getElementById:()=>app,createElement(tag){
+    const el={tag,append(){},setAttribute(){},replaceChildren(){},value:''};
+    elements.push(el);
+    return el;
+  }};
+  let current=saved,output='';
+  const studio={project:async()=>structuredClone(current),saveFile:async({text})=>{output=text;return {ok:true}}};
+  await new Function('studio','document',scripts[id].replace('void show();','return show();'))(studio,document);
+  const button=text=>elements.find(e=>e.tag==='button'&&e.textContent.startsWith(text));
+  const save=async()=>{await button('Save').onclick();return output.trim().split('\r\n')};
+  if(id==='change-log'){
+    assert.ok(button('Save').disabled);
+    current=sample;
+    await button('Refresh').onclick();
+    assert.equal((await save()).length,2);
+    button('Reset').onclick();
+    assert.ok(button('Save').disabled);
+  }else{
+    const picker=elements.find(e=>e.tag==='select');
+    picker.value='1';
+    picker.onchange();
+    assert.equal((await save()).length,id==='hand-tester'?2:3);
+    const input=elements.find(e=>e.tag==='input');
+    input.value='no-such-text';
+    input.oninput();
+    assert.ok(button('Save').disabled);
+  }
+}
+Promise.all(['change-log','copy-limits','type-odds','hand-tester'].map(simulate))
+  .then(()=>console.log('Interactive report simulations passed'));

@@ -32,6 +32,12 @@ def pack(kind,name,description,tags,payload):
     items[key]=row
 
 for name,desc,cols,empty in [
+ ('Change Log','Open before editing. Refresh to compare card values, types and abilities with the opening snapshot.','Card|ID|Change|Before|After','No card changes since opening.'),
+ ('Hand Tester','Draw a random sample from each deck without replacement. Refresh to deal again.','Deck|Draw|Card|ID|Cost|Remaining','Add cards to a deck.'),
+ ('Type Odds','Compare chances of zero, one or multiple cards of each type in a random hand.','Deck|Type|Copies|Hand|Zero|One|Two or more','Add cards to a deck.'),
+ ('Copy Limits','Check total copies of each card ID against your chosen deck limit.','Deck|Card|ID|Copies|Excess','All valid counts are within the limit.'),
+ ('Stat Efficiency','Rank numeric stats per cost within each card type. Only positive costs qualify.','Type|Stat|Card|ID|Cost|Value|Per cost','Add numeric fields and a positive cost.'),
+ ('Name Collisions','Find repeated card names despite differences in case, spacing and Unicode forms.','Card|ID|Type|Group size','No duplicate names.'),
  ('Card Audit','Find missing types, required values, invalid numbers, broken deck links and counts.','Record|ID|Problem|Detail','No issues found in the checked fields.'),
  ('Print List','Total copies across all decks and find unused cards before printing.','Card|ID|Copies|Decks','Create a card first.'),
  ('Cost Curve','Compare copy-weighted cost distributions by deck. Missing costs appear as Unknown.','Deck|Cost|Copies|Share','Add cards to a deck first.'),
@@ -41,6 +47,31 @@ for name,desc,cols,empty in [
     key=slug(name)
     script='const [nameOfTool,description,columns,empty]='+encode([name,desc,cols.split('|'),empty]).decode()+';\n'
     script+=Path('src/report.js').read_text().replace('// REPORT',Path('src',key+'.js').read_text())
+    if key in ['change-log','hand-tester','type-odds','copy-limits']:
+        script=script.replace('function report({data})','function report({data},setting=5,baseline)')
+        script=script.replace('async function show(){','let baseline, setting='+('4' if key=='copy-limits' else '5')+';\nasync function show(){')
+        controls="""const project=await studio.project();
+    if(!baseline||baseline.project?.id!==project.project?.id)baseline=project;
+    let rows=report(project,setting,baseline);
+    """
+        if key=='change-log':
+            controls+="""
+    add(app,"button","Reset baseline to displayed snapshot").onclick=()=>{
+      baseline=project;
+      rows=[];
+      search.oninput();
+    };"""
+        else:
+            controls+="""
+    const label=add(app,"label","SETTING ");
+    const picker=add(label,"select");
+    for(let i=1;i<=30;i++)add(picker,"option",String(i)).selected=i===setting;
+    picker.onchange=()=>{
+      setting=Number(picker.value);
+      rows=report(project,setting);
+      search.oninput();
+    };""".replace("SETTING","Copy limit" if key=='copy-limits' else "Hand size")
+        script=script.replace('const project=await studio.project(), rows=report(project);',controls)
     style="""body{background:#101b29;color:#ecf4ff;font:15px system-ui;padding:18px}
 h1{margin:0;color:#77e3ca}p{color:#b5c8dc}button,input{font:inherit;padding:9px;margin:4px;border-radius:5px;border:1px solid #60819b}
 button{background:#83e4cd;color:#112334;cursor:pointer}button:disabled{opacity:.5}
@@ -58,6 +89,12 @@ for name,bg,ink,accent,primary,font,size in [
  ('Draft Paper','f6f4ed','192738','174f98','245da2','serif',16),
  ('Rose Quartz','fff5f8','351625','922452','982957','humanist',15),
  ('Polar Day','edf6ff','102541','005f82','00618a','system',14),
+ ('Midnight Plum','211326','fff2ff','ff92ca','8b2861','serif',16),
+ ('Solar Sand','fff4d5','321e10','8a3904','8a3904','humanist',15),
+ ('Deep Orbit','0c1026','edf2ff','99baff','374da1','mono',14),
+ ('Jade Mist','edf9ef','132f26','006147','006147','system',16),
+ ('Iron Forge','171c21','fafafa','ffbf61','7a4900','system',18),
+ ('Violet Ledger','f7f3ff','251638','5c2897','5c2897','mono',14),
  ('Ember Code','191919','fff7ef','ff966a','993d19','mono',14)]:
     p=seed('themes/copper-table.cengine-theme')
     def mix(a,b,t):
@@ -94,6 +131,10 @@ for name,stat,groups,exercise in [
  ('Bramble Feast','Flavor',[('Fruit','57324d','Pear Fig Apple Plum'),('Spice','704420','Mint Clove Sage Ginger')],'Shuffle both decks together. Reveal six cards. Take turns buying one ingredient with a personal budget of eight. Score Flavor plus three for each fruit and spice pair.'),
  ('Summit Relay','Distance',[('Trail','204a43','Ridge Creek Pass Gorge'),('Climb','353a61','Spire Cliff Peak Crag')],'Reveal two trails and two climbs. Each player spends up to five stamina on one route per turn. Refill the display after each pick. Race to ten Distance.'),
  ('Lantern Watch','Light',[('Lamp','613823','Torch Flare Wick Beam'),('Spirit','254054','Mist Veil Shade Dusk')],'Play solo. Draw three lamps and reveal a spirit. Spend up to five oil to match or exceed its Light. Discard played cards and refill. Count wins across four encounters.'),
+ ('Reef Rescue','Shelter',[('Coral','165761','Fan Brain Stag Star'),('Reef','313f71','Cove Shoal Bank Shelf')],'Cooperate for four rounds. Reveal two of each type and spend six energy to plant one coral on one reef. Discard the display each round. Reach 32 Shelter together.'),
+ ('Clockwork Cup','Speed',[('Motor','593136','Axle Coil Gear Rotor'),('Frame','254655','Buggy Trike Kart Coupe')],'Deal each racer three motors and three frames. Build one pair for at most seven credits. Compare Speed, discard the pair and race again with the remaining parts. An illegal build scores zero.'),
+ ('Night Courier','Reward',[('Parcel','413054','Letter Crate Chest Vault'),('Route','204942','Lane Canal Rail Tunnel')],'Reveal three cards of each kind. Alternate claiming one parcel and one route. Spend up to six time per delivery. Refill after each trip. Compare Reward after four trips each.'),
+ ('Sky Orchard','Yield',[('Seed','334822','Moss Vine Palm Cedar'),('Cloud','22466d','Dew Rain Fog Storm')],'Give each player five seeds and reveal four shared clouds. Alternate pairing a seed with one available cloud for at most six water. Score Yield from both. Pass if blocked. End after two turns each.'),
  ('Ink Exchange','Prestige',[('Print','433257','Map Scroll Seal Poem'),('Dye','245062','Indigo Soot Ochre Rose')],'Draft four cards each from a mixed display of eight. Publish one print with one dye for a combined Cost of six or less. Highest Prestige wins.')]:
     p=seed('templates/harvest-market.cengine-project')
     key=slug(name)
@@ -120,6 +161,10 @@ for name,stat,groups,exercise in [
             'Bramble Feast': [[(1,1,3),(2,2,3),(3,4,3),(5,7,3)],[(1,0,5),(2,1,3),(3,3,2),(4,6,2)]],
             'Summit Relay': [[(1,1,5),(2,2,3),(3,3,3),(4,5,1)],[(2,2,2),(3,4,4),(4,5,4),(5,7,2)]],
             'Lantern Watch': [[(1,2,4),(2,3,3),(3,5,3),(5,9,2)],[(1,3,3),(2,4,4),(3,6,3),(4,8,2)]],
+            'Reef Rescue': [[(1,1,4),(2,3,3),(3,5,3),(4,7,2)],[(1,2,3),(2,3,4),(3,4,3),(5,8,2)]],
+            'Clockwork Cup': [[(1,1,2),(2,3,4),(3,5,4),(5,9,2)],[(1,2,3),(2,4,3),(4,7,4),(6,9,2)]],
+            'Night Courier': [[(1,2,4),(2,4,3),(4,8,3),(5,9,2)],[(1,1,3),(2,3,3),(3,6,3),(4,8,3)]],
+            'Sky Orchard': [[(1,1,5),(2,4,2),(3,6,3),(5,9,2)],[(1,2,4),(2,3,4),(3,5,2),(4,8,2)]],
             'Ink Exchange': [[(2,3,4),(3,5,3),(4,7,3),(5,9,2)],[(1,1,2),(2,4,3),(3,6,3),(4,8,4)]],
         }
         for title,(cost,power,count) in zip(names.split(),profiles[name][j]):

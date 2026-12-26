@@ -1,6 +1,6 @@
 # Authoring and verification
 
-Use Python 3 with Pillow, Node.js and Windows with Segoe UI installed. Work from the marketplace repository root. Set STUDIO to a Studio checkout containing the marketplace development tool.
+Use Python 3.10 or later with Pillow, Node.js and Windows with Segoe UI installed. Work from the marketplace repository root. Set STUDIO to a Studio checkout containing the marketplace development tool.
 
 ~~~powershell
 python -m pip install Pillow
@@ -10,7 +10,7 @@ python verify.py
 git diff --stat
 ~~~
 
-The builder uses the original Copper Table and Harvest Market packages as schema examples. Keep those files available. The index command reads the packages through Studio's parsers and sorts the catalog. Verification checks listed sizes, digests, previews and archive integrity, then runs the six report functions against the packaged projects.
+The builder uses the original Copper Table and Harvest Market packages as schema examples. Keep those files available. The index command reads the packages through Studio's parsers and sorts the catalog. Verification checks listed sizes, digests, previews and archive integrity, then runs the twelve report functions against the packaged projects.
 
 ## Add a report
 
