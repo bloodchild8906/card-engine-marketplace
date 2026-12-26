@@ -1,4 +1,5 @@
 from pathlib import Path
+import io,base64
 import hashlib,json,zipfile
 from PIL import Image,ImageDraw,ImageFont
 
@@ -19,6 +20,26 @@ def pack(kind,name,description,tags,payload):
     key=slug(name)
     suffix='project' if kind=='template' else kind
     path=Path(kind+'s',key+'.cengine-'+suffix)
+    if kind=='theme':
+        c=payload['colors']
+        compact=payload['layout']['ribbon']=='compact'
+        align='start' if compact else 'center'
+        payload['login']=dict(panel='inset' if compact else 'full',logoSize=76 if compact else 100,logoAlign=align,textAlign=align)
+        payload['splash']=dict(logoSide='left',logoSize=94,titleAlign='start',radius=10 if compact else 18,
+            background=c['background'],highlight=c['selected'],text=c['text'],muted=c['muted'],progress=c['accent'],border=c['border'])
+        payload['artwork']=[]
+        for surface in ('login','splash'):
+            canvas=Image.new('RGBA',(640,480),(0,0,0,0))
+            pen=ImageDraw.Draw(canvas)
+            for n in range(5):
+                r=50+25*n
+                for x,y in [(0,0),(640,480)]:
+                    pen.ellipse((x-r,y-r,x+r,y+r),outline=c['accent'],width=3 if n==2 else 1)
+            buf=io.BytesIO()
+            canvas.save(buf,format='PNG')
+            data=buf.getvalue()
+            payload['artwork'].append(dict(id=surface+'-rings',surface=surface,kind='background',x=0,y=0,width=100,height=100,
+                opacity=32,asset=dict(data='data:image/png;base64,'+base64.b64encode(data).decode(),sha256=digest(data))))
     body=encode(dict(format='card-engine-portable-package-v1',kind=kind,payload=payload,assets=[]))
     with zipfile.ZipFile(path,'w') as z:
         for filename,data in [('manifest.json',body),('manifest.sha256',(digest(body)+'\n').encode())]:
@@ -27,7 +48,11 @@ def pack(kind,name,description,tags,payload):
             z.getinfo(filename).external_attr=0
     row=dict(id=key,name=name,type=kind,version='1.0.0',author='Marketplace Toolkit',description=description,
              file=path.as_posix(),size=path.stat().st_size,sha256=digest(path.read_bytes()),tags=tags.split())
-    if kind=='theme': row['preview']='previews/'+key+'-screens.jpg'
+    if kind=='theme':
+        row['version']='1.1.0'
+        row['description']=description+' Includes project login layout, splash screen and embedded artwork.'
+        if key=='copper-table':row['author']='Card Engine Studio'
+        row['preview']='previews/'+key+'-screens.jpg'
     if kind=='plugin': row['permissions']=payload['permissions']
     items[key]=row
 
@@ -80,6 +105,7 @@ th{position:sticky;top:0;background:#30465c}tr:nth-child(even){background:#1b2b4
     pack('plugin',name,desc,'csv '+key.replace('-',' '),dict(format='cengine-plugin-v1',id=key,name=name,version='1.0.0',
         author='Marketplace Toolkit',description=desc,permissions=['project:read','file:save'],script=script,style=style))
 
+pack('theme','Copper Table','A warm dark theme with copper accents and serif headings.','dark warm',seed('themes/copper-table.cengine-theme'))
 for name,bg,ink,accent,primary,font,size in [
  ('Tidal Glass','081825','edfaff','5fe2de','09686e','humanist',15),
  ('Orchid Night','181225','fff4ff','daa1ff','753fa1','serif',16),

@@ -17,6 +17,14 @@ for item in catalog['items']:
         raw=z.read('manifest.json')
         assert hashlib.sha256(raw).hexdigest()==z.read('manifest.sha256').decode().strip()
         p=json.loads(raw)['payload']
+        if item['type']=='theme':
+            import base64
+            assert p['login']['panel'] in ('full','inset')
+            assert p['splash']['progress']==p['colors']['accent']
+            assert {a['surface'] for a in p['artwork']}=={'login','splash'}
+            for a in p['artwork']:
+                asset=a['asset']
+                assert hashlib.sha256(base64.b64decode(asset['data'].split(',')[1])).hexdigest()==asset['sha256']
         if item['type']=='plugin' and key!='deck-report':
             scripts[key]=p['script']
         if item['type']=='template':

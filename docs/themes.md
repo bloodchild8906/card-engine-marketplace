@@ -1,6 +1,6 @@
 # Theme gallery
 
-Each illustration shows a protected project login, startup splash and sample Studio homepage. These are design concepts using the packaged palette and heading font. The logo, project names and screen layouts are examples. Studio can apply separate project branding.
+Each illustration shows a protected project login, startup splash and sample in-project Home screen. All themes include login layout, splash settings and artwork. These scaled illustrations use sample project content. Welcome stays fixed. Studio controls sign-in fields and login colors.
 
 [Copper Table](#copper-table) | [Deep Orbit](#deep-orbit) | [Draft Paper](#draft-paper) | [Ember Code](#ember-code) | [Iron Forge](#iron-forge) | [Jade Mist](#jade-mist) | [Midnight Plum](#midnight-plum) | [Orchid Night](#orchid-night) | [Pine Trail](#pine-trail) | [Polar Day](#polar-day) | [Rose Quartz](#rose-quartz) | [Signal Black](#signal-black) | [Solar Sand](#solar-sand) | [Tidal Glass](#tidal-glass) | [Violet Ledger](#violet-ledger)
 
