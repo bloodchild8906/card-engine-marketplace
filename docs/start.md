@@ -1,6 +1,6 @@
 # From installation to first report
 
-1. Open Marketplace from Welcome or choose Content > Marketplace in a project. Check the Marketplaces tab for the repository listed in the [README](../README.md).
+1. Open Marketplace from Welcome or choose Content > Marketplace in a project. Install themes from Welcome to share them across all projects. Inside an open project, theme installs go only to that project. Save the project to keep them. Manage shared theme updates and removal from Welcome. Check the Marketplaces tab for the repository listed in the [README](../README.md).
 2. Browse for Beacon Fleet, Draw Odds and a theme such as Tidal Glass. Install each separately. Read the plugin permission prompt before accepting. Project read access exposes project data to the plugin. File save lets you choose an export destination.
 3. Check that Tidal Glass appears under Global Settings > Themes. Welcome keeps its built-in appearance.
 4. Choose New Project and select Beacon Fleet. Give your copy a new name. Select Tidal Glass in project branding and save. Open the Frigate deck and confirm it contains 12 cards.
