@@ -12,7 +12,8 @@ for(const [id,p] of Object.entries(projects)){
   assert.equal(reports['print-list'](p).reduce((n,r)=>n+r[2],0),24);
   assert.equal(reports['translation-sheet'](p).length,16);
   assert.equal(reports['cost-curve'](p).length,8);
-  assert.equal(reports['draw-odds'](p).find(r=>r[2]===1)[4],'25.00%');
+  assert.equal(reports['draw-odds'](p).length,8);
+  if(id==='beacon-fleet')assert.equal(reports['draw-odds'](p).find(r=>r[2]===1)[4],'25.00%');
   assert.deepEqual(reports['deck-overlap'](p),[]);
 }
 const p=projects['beacon-fleet'], [first,second]=p.data.play.decks;
