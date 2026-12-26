@@ -1,0 +1,27 @@
+"""Check shipped bytes and run the packaged reports with Node."""
+from pathlib import Path
+import json,hashlib,zipfile,subprocess
+catalog=json.loads(Path('cengine-marketplace.json').read_bytes())
+scripts={}
+projects={}
+ids=set()
+for item in catalog['items']:
+    key=item['id']
+    assert key not in ids
+    ids.add(key)
+    file=Path(item['file'])
+    assert file.stat().st_size==item['size']
+    assert hashlib.sha256(file.read_bytes()).hexdigest()==item['sha256']
+    if 'preview' in item: assert Path(item['preview']).exists()
+    with zipfile.ZipFile(file) as z:
+        raw=z.read('manifest.json')
+        assert hashlib.sha256(raw).hexdigest()==z.read('manifest.sha256').decode().strip()
+        p=json.loads(raw)['payload']
+        if item['type']=='plugin' and key!='deck-report':
+            scripts[key]=p['script']
+        if item['type']=='template':
+            a=p['archive']
+            assert hashlib.sha256(json.dumps(a['payload'],separators=(',',':')).encode()).hexdigest()==a['sha256']
+            projects[key]=a['payload']
+subprocess.run(['node','src/test.cjs'],input=json.dumps([scripts,projects]).encode(),check=True)
+print(len(ids),'packages verified')

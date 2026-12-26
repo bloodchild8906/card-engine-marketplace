@@ -3,6 +3,56 @@
   "name": "Card Engine Marketplace",
   "items": [
     {
+      "id": "beacon-fleet",
+      "name": "Beacon Fleet",
+      "type": "template",
+      "version": "1.0.0",
+      "author": "Marketplace Toolkit",
+      "description": "Scout and Frigate decks with Cost and Hull. Eight cards and two layouts. Manual playtest guide included in repository.",
+      "file": "templates/beacon-fleet.cengine-project",
+      "size": 1177,
+      "sha256": "68fb874014913c429007b7d151e7e5d004b9d66929c906c5a58dfa51e89b97ca",
+      "tags": [
+        "starter",
+        "hull"
+      ]
+    },
+    {
+      "id": "bramble-feast",
+      "name": "Bramble Feast",
+      "type": "template",
+      "version": "1.0.0",
+      "author": "Marketplace Toolkit",
+      "description": "Fruit and Spice decks with Cost and Flavor. Eight cards and two layouts. Manual playtest guide included in repository.",
+      "file": "templates/bramble-feast.cengine-project",
+      "size": 1174,
+      "sha256": "c8e251c3005c7764ece540dac4b1713ae2f5627a14e6de46c15fe1091db8edf9",
+      "tags": [
+        "starter",
+        "flavor"
+      ]
+    },
+    {
+      "id": "card-audit",
+      "name": "Card Audit",
+      "type": "plugin",
+      "version": "1.0.0",
+      "author": "Marketplace Toolkit",
+      "description": "Find missing types, required values, invalid numbers, broken deck links and counts.",
+      "file": "plugins/card-audit.cengine-plugin",
+      "size": 2251,
+      "sha256": "530c086c9fa54961d95ac6151b3f6601b21adc25cab4e7529df265a89e96df5b",
+      "tags": [
+        "csv",
+        "card",
+        "audit"
+      ],
+      "permissions": [
+        "project:read",
+        "file:save"
+      ]
+    },
+    {
       "name": "Copper Table",
       "id": "copper-table",
       "type": "theme",
@@ -16,6 +66,46 @@
       "tags": [
         "dark",
         "warm"
+      ]
+    },
+    {
+      "id": "cost-curve",
+      "name": "Cost Curve",
+      "type": "plugin",
+      "version": "1.0.0",
+      "author": "Marketplace Toolkit",
+      "description": "Compare copy-weighted cost distributions by deck. Missing costs appear as Unknown.",
+      "file": "plugins/cost-curve.cengine-plugin",
+      "size": 2218,
+      "sha256": "c86d1eaf9fc2cac5054d271fbf7f0e6466050b804fb1778367b0791c11dbfa48",
+      "tags": [
+        "csv",
+        "cost",
+        "curve"
+      ],
+      "permissions": [
+        "project:read",
+        "file:save"
+      ]
+    },
+    {
+      "id": "deck-overlap",
+      "name": "Deck Overlap",
+      "type": "plugin",
+      "version": "1.0.0",
+      "author": "Marketplace Toolkit",
+      "description": "Identify cards shared between decks and see where else each is used.",
+      "file": "plugins/deck-overlap.cengine-plugin",
+      "size": 2126,
+      "sha256": "abc7e4ec95720bcee581a8f039fb78c47b47fd43b954e8eccc32828e11a604f8",
+      "tags": [
+        "csv",
+        "deck",
+        "overlap"
+      ],
+      "permissions": [
+        "project:read",
+        "file:save"
       ]
     },
     {
@@ -38,6 +128,58 @@
       ]
     },
     {
+      "id": "draft-paper",
+      "name": "Draft Paper",
+      "type": "theme",
+      "version": "1.0.0",
+      "author": "Marketplace Toolkit",
+      "description": "Light workspace with serif headings, size 16 text and a comfortable ribbon.",
+      "file": "themes/draft-paper.cengine-theme",
+      "size": 643,
+      "sha256": "0e72229d266233979b1d974b4e07aaae862883575148602f6a585afd8dc05994",
+      "tags": [
+        "light",
+        "comfortable"
+      ],
+      "preview": "previews/draft-paper.jpg"
+    },
+    {
+      "id": "draw-odds",
+      "name": "Draw Odds",
+      "type": "plugin",
+      "version": "1.0.0",
+      "author": "Marketplace Toolkit",
+      "description": "Chance of drawing at least one copy in a random hand without replacement.",
+      "file": "plugins/draw-odds.cengine-plugin",
+      "size": 2233,
+      "sha256": "b31769a2228f2adcf6746f57f65cf4b8f106d22ba0a01410ed9586915b6c4c2a",
+      "tags": [
+        "csv",
+        "draw",
+        "odds"
+      ],
+      "permissions": [
+        "project:read",
+        "file:save"
+      ]
+    },
+    {
+      "id": "ember-code",
+      "name": "Ember Code",
+      "type": "theme",
+      "version": "1.0.0",
+      "author": "Marketplace Toolkit",
+      "description": "Dark workspace with mono headings, size 14 text and a compact ribbon.",
+      "file": "themes/ember-code.cengine-theme",
+      "size": 641,
+      "sha256": "11604ee6379f5507cdd332044488366c483fc1953adf267fda2b57fd3b4c0dc8",
+      "tags": [
+        "dark",
+        "compact"
+      ],
+      "preview": "previews/ember-code.jpg"
+    },
+    {
       "name": "Harvest Market",
       "description": "A small set of market goods with cost and points, one card layout and a shared deck. Add your own rules and board.",
       "id": "harvest-market",
@@ -50,6 +192,187 @@
       "tags": [
         "starter",
         "two players"
+      ]
+    },
+    {
+      "id": "ink-exchange",
+      "name": "Ink Exchange",
+      "type": "template",
+      "version": "1.0.0",
+      "author": "Marketplace Toolkit",
+      "description": "Print and Dye decks with Cost and Prestige. Eight cards and two layouts. Manual playtest guide included in repository.",
+      "file": "templates/ink-exchange.cengine-project",
+      "size": 1176,
+      "sha256": "8b1caa328a5eaa9ca2c0c023bcb8883f23fda0443ede1f08b1499c629458846f",
+      "tags": [
+        "starter",
+        "prestige"
+      ]
+    },
+    {
+      "id": "lantern-watch",
+      "name": "Lantern Watch",
+      "type": "template",
+      "version": "1.0.0",
+      "author": "Marketplace Toolkit",
+      "description": "Lamp and Spirit decks with Cost and Light. Eight cards and two layouts. Manual playtest guide included in repository.",
+      "file": "templates/lantern-watch.cengine-project",
+      "size": 1172,
+      "sha256": "2c3d9ea7f9ee728a78a444106c2f23f6e61b9adbd87835c0fe5a679f653f3e8d",
+      "tags": [
+        "starter",
+        "light"
+      ]
+    },
+    {
+      "id": "orchid-night",
+      "name": "Orchid Night",
+      "type": "theme",
+      "version": "1.0.0",
+      "author": "Marketplace Toolkit",
+      "description": "Dark workspace with serif headings, size 16 text and a comfortable ribbon.",
+      "file": "themes/orchid-night.cengine-theme",
+      "size": 642,
+      "sha256": "92cffcb6613b6b984d6170018cca7b9a5d0bdfcf934a852637289e3b6a577549",
+      "tags": [
+        "dark",
+        "comfortable"
+      ],
+      "preview": "previews/orchid-night.jpg"
+    },
+    {
+      "id": "pine-trail",
+      "name": "Pine Trail",
+      "type": "theme",
+      "version": "1.0.0",
+      "author": "Marketplace Toolkit",
+      "description": "Dark workspace with humanist headings, size 15 text and a comfortable ribbon.",
+      "file": "themes/pine-trail.cengine-theme",
+      "size": 638,
+      "sha256": "da66d50f6fbbc34bd8f46f159a62964ff7fb93fd61e38d147545a1f1200a93ef",
+      "tags": [
+        "dark",
+        "comfortable"
+      ],
+      "preview": "previews/pine-trail.jpg"
+    },
+    {
+      "id": "polar-day",
+      "name": "Polar Day",
+      "type": "theme",
+      "version": "1.0.0",
+      "author": "Marketplace Toolkit",
+      "description": "Light workspace with system headings, size 14 text and a compact ribbon.",
+      "file": "themes/polar-day.cengine-theme",
+      "size": 638,
+      "sha256": "d7a33e93b179c38960b908c135ad59aa7fe49ecd78c4f1a847c343caf8f61456",
+      "tags": [
+        "light",
+        "compact"
+      ],
+      "preview": "previews/polar-day.jpg"
+    },
+    {
+      "id": "print-list",
+      "name": "Print List",
+      "type": "plugin",
+      "version": "1.0.0",
+      "author": "Marketplace Toolkit",
+      "description": "Total copies across all decks and find unused cards before printing.",
+      "file": "plugins/print-list.cengine-plugin",
+      "size": 2098,
+      "sha256": "27dfc059a4830f00eaaa93146bf1860179f181365753bd6619ab7a085e940094",
+      "tags": [
+        "csv",
+        "print",
+        "list"
+      ],
+      "permissions": [
+        "project:read",
+        "file:save"
+      ]
+    },
+    {
+      "id": "rose-quartz",
+      "name": "Rose Quartz",
+      "type": "theme",
+      "version": "1.0.0",
+      "author": "Marketplace Toolkit",
+      "description": "Light workspace with humanist headings, size 15 text and a comfortable ribbon.",
+      "file": "themes/rose-quartz.cengine-theme",
+      "size": 639,
+      "sha256": "a30af22c35e0c7aff1cb3d8a533b009acc4637afd02c5c0f0b2ceff6da6c6336",
+      "tags": [
+        "light",
+        "comfortable"
+      ],
+      "preview": "previews/rose-quartz.jpg"
+    },
+    {
+      "id": "signal-black",
+      "name": "Signal Black",
+      "type": "theme",
+      "version": "1.0.0",
+      "author": "Marketplace Toolkit",
+      "description": "Dark workspace with system headings, size 18 text and a comfortable ribbon.",
+      "file": "themes/signal-black.cengine-theme",
+      "size": 624,
+      "sha256": "1054c87fa85b070adb08334021ee4bdbb8a934f8212a65b4becf34937c1acb84",
+      "tags": [
+        "dark",
+        "comfortable"
+      ],
+      "preview": "previews/signal-black.jpg"
+    },
+    {
+      "id": "summit-relay",
+      "name": "Summit Relay",
+      "type": "template",
+      "version": "1.0.0",
+      "author": "Marketplace Toolkit",
+      "description": "Trail and Climb decks with Cost and Distance. Eight cards and two layouts. Manual playtest guide included in repository.",
+      "file": "templates/summit-relay.cengine-project",
+      "size": 1169,
+      "sha256": "fd1a08a27ac6092ce4e97adbf56831e0ad55b97a62723378b20f300435c21d14",
+      "tags": [
+        "starter",
+        "distance"
+      ]
+    },
+    {
+      "id": "tidal-glass",
+      "name": "Tidal Glass",
+      "type": "theme",
+      "version": "1.0.0",
+      "author": "Marketplace Toolkit",
+      "description": "Dark workspace with humanist headings, size 15 text and a comfortable ribbon.",
+      "file": "themes/tidal-glass.cengine-theme",
+      "size": 637,
+      "sha256": "4748ec1c2e96c659cf00e43564bf58d58a89ae62d3f399092d1c111a4c7a973e",
+      "tags": [
+        "dark",
+        "comfortable"
+      ],
+      "preview": "previews/tidal-glass.jpg"
+    },
+    {
+      "id": "translation-sheet",
+      "name": "Translation Sheet",
+      "type": "plugin",
+      "version": "1.0.0",
+      "author": "Marketplace Toolkit",
+      "description": "Export nonnumeric text values with stable card IDs and a blank translation column.",
+      "file": "plugins/translation-sheet.cengine-plugin",
+      "size": 2085,
+      "sha256": "321914b5e03952b8c18198c8fd7ce8f8cd84c61b2e26f52d2b8ca64d4e94dbeb",
+      "tags": [
+        "csv",
+        "translation",
+        "sheet"
+      ],
+      "permissions": [
+        "project:read",
+        "file:save"
       ]
     }
   ],
