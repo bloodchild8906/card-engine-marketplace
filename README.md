@@ -21,7 +21,7 @@ Studio installs a file only when it matches the checksum in the listing. Plugins
 ## Choose a starting point
 
 - [Install and run your first report](docs/start.md)
-- [Compare fourteen theme palettes](docs/themes.md)
+- [Compare all 15 themes across login, splash, homepage and palette previews](docs/themes.md)
 - [Try nine tabletop playtests with deck lists](docs/playtests.md)
 - [Use the twelve project tools](docs/tools.md)
 - [Build, test and contribute packages](docs/authoring.md)

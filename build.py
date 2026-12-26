@@ -27,7 +27,7 @@ def pack(kind,name,description,tags,payload):
             z.getinfo(filename).external_attr=0
     row=dict(id=key,name=name,type=kind,version='1.0.0',author='Marketplace Toolkit',description=description,
              file=path.as_posix(),size=path.stat().st_size,sha256=digest(path.read_bytes()),tags=tags.split())
-    if kind=='theme': row['preview']='previews/'+key+'.jpg'
+    if kind=='theme': row['preview']='previews/'+key+'-screens.jpg'
     if kind=='plugin': row['permissions']=payload['permissions']
     items[key]=row
 
@@ -80,7 +80,6 @@ th{position:sticky;top:0;background:#30465c}tr:nth-child(even){background:#1b2b4
     pack('plugin',name,desc,'csv '+key.replace('-',' '),dict(format='cengine-plugin-v1',id=key,name=name,version='1.0.0',
         author='Marketplace Toolkit',description=desc,permissions=['project:read','file:save'],script=script,style=style))
 
-gallery=['# Studio palettes','','Illustrative swatches using the packaged colors. Layouts are schematic.','']
 for name,bg,ink,accent,primary,font,size in [
  ('Tidal Glass','081825','edfaff','5fe2de','09686e','humanist',15),
  ('Orchid Night','181225','fff4ff','daa1ff','753fa1','serif',16),
@@ -123,8 +122,6 @@ for name,bg,ink,accent,primary,font,size in [
         label(x,292,c[k],18,'text')
     file='previews/'+slug(name)+'.jpg'
     im.save(file,quality=94)
-    gallery.extend(['## '+name,'',f'![{name}](../{file})',''])
-Path('docs/themes.md').write_text('\n'.join(gallery),encoding='utf8',newline='\n')
 guide=['# First playtests','','Each starter contains two card layouts and two 12-card decks. The lower left number is Cost. The lower right number is the stat named below. Use the exercises as tabletop rules. Boards, automation and win conditions are yours to implement.','']
 for name,stat,groups,exercise in [
  ('Beacon Fleet','Hull',[('Scout','243951','Kite Swift Echo Wisp'),('Frigate','61324a','Atlas Nova Haven Lance')],'Give each player one fleet and six fuel. Draw four and buy ships from that hand. Compare total Hull. Swap fleets and repeat to check first-hand bias.'),

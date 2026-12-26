@@ -3,9 +3,11 @@
 Use Python 3.10 or later with Pillow, Node.js and Windows with Segoe UI installed. Work from the marketplace repository root. Set STUDIO to a Studio checkout containing the marketplace development tool.
 
 ~~~powershell
-python -m pip install Pillow
+python -m pip install Pillow playwright
+python -m playwright install chromium
 python build.py
 node "$env:STUDIO\script-console\dev-tools\marketplace.cjs" index .
+python gallery.py
 python verify.py
 git diff --stat
 ~~~

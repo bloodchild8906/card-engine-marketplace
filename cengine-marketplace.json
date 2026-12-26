@@ -97,7 +97,7 @@
       "size": 680,
       "author": "Card Engine Studio",
       "description": "A warm dark theme with copper accents and serif headings.",
-      "preview": "previews/copper-table.jpg",
+      "preview": "previews/copper-table-screens.jpg",
       "tags": [
         "dark",
         "warm"
@@ -196,7 +196,7 @@
         "dark",
         "compact"
       ],
-      "preview": "previews/deep-orbit.jpg"
+      "preview": "previews/deep-orbit-screens.jpg"
     },
     {
       "id": "draft-paper",
@@ -212,7 +212,7 @@
         "light",
         "comfortable"
       ],
-      "preview": "previews/draft-paper.jpg"
+      "preview": "previews/draft-paper-screens.jpg"
     },
     {
       "id": "draw-odds",
@@ -248,7 +248,7 @@
         "dark",
         "compact"
       ],
-      "preview": "previews/ember-code.jpg"
+      "preview": "previews/ember-code-screens.jpg"
     },
     {
       "id": "hand-tester",
@@ -314,7 +314,7 @@
         "dark",
         "comfortable"
       ],
-      "preview": "previews/iron-forge.jpg"
+      "preview": "previews/iron-forge-screens.jpg"
     },
     {
       "id": "jade-mist",
@@ -330,7 +330,7 @@
         "light",
         "comfortable"
       ],
-      "preview": "previews/jade-mist.jpg"
+      "preview": "previews/jade-mist-screens.jpg"
     },
     {
       "id": "lantern-watch",
@@ -361,7 +361,7 @@
         "dark",
         "comfortable"
       ],
-      "preview": "previews/midnight-plum.jpg"
+      "preview": "previews/midnight-plum-screens.jpg"
     },
     {
       "id": "name-collisions",
@@ -412,7 +412,7 @@
         "dark",
         "comfortable"
       ],
-      "preview": "previews/orchid-night.jpg"
+      "preview": "previews/orchid-night-screens.jpg"
     },
     {
       "id": "pine-trail",
@@ -428,7 +428,7 @@
         "dark",
         "comfortable"
       ],
-      "preview": "previews/pine-trail.jpg"
+      "preview": "previews/pine-trail-screens.jpg"
     },
     {
       "id": "polar-day",
@@ -444,7 +444,7 @@
         "light",
         "compact"
       ],
-      "preview": "previews/polar-day.jpg"
+      "preview": "previews/polar-day-screens.jpg"
     },
     {
       "id": "print-list",
@@ -495,7 +495,7 @@
         "light",
         "comfortable"
       ],
-      "preview": "previews/rose-quartz.jpg"
+      "preview": "previews/rose-quartz-screens.jpg"
     },
     {
       "id": "signal-black",
@@ -511,7 +511,7 @@
         "dark",
         "comfortable"
       ],
-      "preview": "previews/signal-black.jpg"
+      "preview": "previews/signal-black-screens.jpg"
     },
     {
       "id": "sky-orchard",
@@ -542,7 +542,7 @@
         "light",
         "comfortable"
       ],
-      "preview": "previews/solar-sand.jpg"
+      "preview": "previews/solar-sand-screens.jpg"
     },
     {
       "id": "stat-efficiency",
@@ -593,7 +593,7 @@
         "dark",
         "comfortable"
       ],
-      "preview": "previews/tidal-glass.jpg"
+      "preview": "previews/tidal-glass-screens.jpg"
     },
     {
       "id": "translation-sheet",
@@ -649,7 +649,7 @@
         "light",
         "compact"
       ],
-      "preview": "previews/violet-ledger.jpg"
+      "preview": "previews/violet-ledger-screens.jpg"
     }
   ],
   "description": "Themes, project templates and plugins for Card Engine Studio."
