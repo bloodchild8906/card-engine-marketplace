@@ -1,0 +1,57 @@
+{
+  "format": "cengine-marketplace-v1",
+  "name": "Card Engine Marketplace",
+  "items": [
+    {
+      "name": "Copper Table",
+      "id": "copper-table",
+      "type": "theme",
+      "version": "1.0.0",
+      "file": "themes/copper-table.cengine-theme",
+      "sha256": "6c9f3c633fd3ca63b92727e37337cdf8dbe84f586518e51157ccb510ee701c09",
+      "size": 680,
+      "author": "Card Engine Studio",
+      "description": "A warm dark theme with copper accents and serif headings.",
+      "preview": "previews/copper-table.jpg",
+      "tags": [
+        "dark",
+        "warm"
+      ]
+    },
+    {
+      "id": "deck-report",
+      "name": "Deck Report",
+      "version": "1.0.0",
+      "permissions": [
+        "project:read",
+        "file:save"
+      ],
+      "description": "Shows how many cards of each type every deck holds and saves the result as a CSV file.",
+      "author": "Card Engine Studio",
+      "type": "plugin",
+      "file": "plugins/deck-report.cengine-plugin",
+      "sha256": "cedd0b3461587bb42224d2713cfb6d9e8bbb7731750921d44be51a02c09316f8",
+      "size": 1684,
+      "tags": [
+        "decks",
+        "csv"
+      ]
+    },
+    {
+      "name": "Harvest Market",
+      "description": "A small set of market goods with cost and points, one card layout and a shared deck. Add your own rules and board.",
+      "id": "harvest-market",
+      "type": "template",
+      "version": "1.0.1",
+      "file": "templates/harvest-market.cengine-project",
+      "sha256": "374c4124641731d5be56407d3f4b76072ee77d5a1f48cd38a5c4e7e523740dfa",
+      "size": 1252,
+      "author": "Card Engine Studio",
+      "tags": [
+        "starter",
+        "two players"
+      ]
+    }
+  ],
+  "description": "Themes, project templates and plugins for Card Engine Studio."
+}
