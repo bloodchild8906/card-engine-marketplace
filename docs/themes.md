@@ -2,7 +2,7 @@
 
 Each illustration shows a protected project login, startup splash and sample in-project Home screen. All themes include login layout, splash settings and artwork. These scaled illustrations use sample project content. Welcome stays fixed. Studio controls sign-in fields and login colors.
 
-[Copper Table](#copper-table) | [Deep Orbit](#deep-orbit) | [Draft Paper](#draft-paper) | [Ember Code](#ember-code) | [Iron Forge](#iron-forge) | [Jade Mist](#jade-mist) | [Midnight Plum](#midnight-plum) | [Orchid Night](#orchid-night) | [Pine Trail](#pine-trail) | [Polar Day](#polar-day) | [Rose Quartz](#rose-quartz) | [Signal Black](#signal-black) | [Solar Sand](#solar-sand) | [Tidal Glass](#tidal-glass) | [Violet Ledger](#violet-ledger)
+[Copper Table](#copper-table) | [Deep Orbit](#deep-orbit) | [Draft Paper](#draft-paper) | [Ember Code](#ember-code) | [Harbor Ink](#harbor-ink) | [Iron Forge](#iron-forge) | [Jade Mist](#jade-mist) | [Midnight Plum](#midnight-plum) | [Orchid Night](#orchid-night) | [Pine Trail](#pine-trail) | [Polar Day](#polar-day) | [Rose Quartz](#rose-quartz) | [Signal Black](#signal-black) | [Solar Sand](#solar-sand) | [Tidal Glass](#tidal-glass) | [Violet Ledger](#violet-ledger)
 
 ## Copper Table
 
@@ -35,6 +35,14 @@ Each illustration shows a protected project login, startup splash and sample in-
 ![Ember Code palette](../previews/ember-code.jpg)
 
 [Theme package](../themes/ember-code.cengine-theme) | [Back to gallery](#theme-gallery)
+
+## Harbor Ink
+
+![Harbor Ink login, splash and sample homepage](../previews/harbor-ink-screens.jpg)
+
+![Harbor Ink palette](../previews/harbor-ink.jpg)
+
+[Theme package](../themes/harbor-ink.cengine-theme) | [Back to gallery](#theme-gallery)
 
 ## Iron Forge
 

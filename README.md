@@ -24,10 +24,14 @@ In Studio, open the **Marketplace**, choose an item and select **Install**. If t
 
 Studio installs a file only when it matches the checksum in the listing. Plugins have no internet access and ask for permission before they are installed.
 
+## Everything listed
+
+[All 55 downloads](docs/downloads.md): 16 themes, 18 project types and 21 plugins. Each one is a separate file and installs on its own. The theme and the eight project types that come with Studio are listed too.
+
 ## Choose a starting point
 
 - [Install and run your first report](docs/start.md)
-- [Compare all 15 themes across login, splash, homepage and palette previews](docs/themes.md)
+- [Compare all 16 themes across login, splash, homepage and palette previews](docs/themes.md)
 - [Try nine tabletop playtests with deck lists](docs/playtests.md)
 - [Use the twenty project tools](docs/tools.md)
 - [Build, test and contribute packages](docs/authoring.md)

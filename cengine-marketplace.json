@@ -18,6 +18,21 @@
       ]
     },
     {
+      "name": "Blank project",
+      "description": "Start with empty card, board and rule libraries. Also comes with Studio.",
+      "id": "blank-project",
+      "type": "template",
+      "version": "1.0.0",
+      "file": "templates/blank-project.cengine-project",
+      "sha256": "ee39d9c399134304f58ec74d14f6a1db0ab577b1af6314653ca9f3b1b93dfd4e",
+      "size": 700,
+      "author": "Card Engine Studio",
+      "tags": [
+        "starter",
+        "empty"
+      ]
+    },
+    {
       "id": "bramble-feast",
       "name": "Bramble Feast",
       "type": "template",
@@ -331,6 +346,22 @@
       ]
     },
     {
+      "name": "Harbor Ink",
+      "id": "harbor-ink",
+      "type": "theme",
+      "version": "1.0.0",
+      "file": "themes/harbor-ink.cengine-theme",
+      "sha256": "e298ed1fae9f9085d0f94d9d7c668c3eb40ed9a51839e2a03a3f8502055a9403",
+      "size": 4378,
+      "author": "Card Engine Studio",
+      "tags": [
+        "dark",
+        "compact"
+      ],
+      "description": "The dark teal theme that comes with Studio, with serif headings and the project files on the right. Adds a login layout, splash screen and artwork.",
+      "preview": "previews/harbor-ink-screens.jpg"
+    },
+    {
       "name": "Harvest Market",
       "description": "A small set of market goods with cost and points, one card layout and a shared deck. Add your own rules and board.",
       "id": "harvest-market",
@@ -599,6 +630,22 @@
       "preview": "previews/rose-quartz-screens.jpg"
     },
     {
+      "name": "Sample project",
+      "description": "An original two-seat card game with a board, turn rules, and two starter decks. Also comes with Studio.",
+      "id": "sample-project",
+      "type": "template",
+      "version": "1.0.0",
+      "file": "templates/sample-project.cengine-project",
+      "sha256": "0689a84bed3b9c144de379d093fbfa7a32e43f72b11a0bf412ab7add91ab2c19",
+      "size": 2049,
+      "author": "Card Engine Studio",
+      "tags": [
+        "starter",
+        "two players",
+        "decks"
+      ]
+    },
+    {
       "id": "seat-crossover",
       "name": "Seat Crossover",
       "type": "plugin",
@@ -636,6 +683,21 @@
       "permissions": [
         "project:read",
         "file:save"
+      ]
+    },
+    {
+      "name": "Shared tabletop",
+      "description": "Start with a shared pile without assuming life or mana. Also comes with Studio.",
+      "id": "shared-tabletop",
+      "type": "template",
+      "version": "1.0.0",
+      "file": "templates/shared-tabletop.cengine-project",
+      "sha256": "c376d1fb36d315b3178eacbb127324bf109904df0aacfae806dfa269625b3b57",
+      "size": 1029,
+      "author": "Card Engine Studio",
+      "tags": [
+        "starter",
+        "tabletop"
       ]
     },
     {
@@ -690,6 +752,21 @@
       ]
     },
     {
+      "name": "Snap",
+      "description": "Two players turn cards onto one pile. Anyone may call at any time, and a wrong call costs a card. Also comes with Studio.",
+      "id": "snap",
+      "type": "template",
+      "version": "1.0.0",
+      "file": "templates/snap.cengine-project",
+      "sha256": "13c18f08bba1811ec2986eb17e99fa5a22dc989b5729e1dc8cd12da35cd4f7c8",
+      "size": 8123,
+      "author": "Card Engine Studio",
+      "tags": [
+        "complete game",
+        "two players"
+      ]
+    },
+    {
       "id": "solar-sand",
       "name": "Solar Sand",
       "type": "theme",
@@ -704,6 +781,21 @@
         "comfortable"
       ],
       "preview": "previews/solar-sand-screens.jpg"
+    },
+    {
+      "name": "Solitaire",
+      "description": "Klondike patience for one player. The server deals, checks every move and hides face-down cards. Also comes with Studio.",
+      "id": "solitaire",
+      "type": "template",
+      "version": "1.0.0",
+      "file": "templates/solitaire.cengine-project",
+      "sha256": "159c4008196266a70c8bfa9004463875d2560a0a9b2e82bf7f3a89e4c5a77597",
+      "size": 9053,
+      "author": "Card Engine Studio",
+      "tags": [
+        "complete game",
+        "one player"
+      ]
     },
     {
       "id": "stat-efficiency",
@@ -757,6 +849,22 @@
       "preview": "previews/tidal-glass-screens.jpg"
     },
     {
+      "name": "Trading card game",
+      "description": "Start with a playmat, standard turn and resource example. Also comes with Studio.",
+      "id": "trading-card-game",
+      "type": "template",
+      "version": "1.0.0",
+      "file": "templates/trading-card-game.cengine-project",
+      "sha256": "131d1983daac7b28c815118f0e43e9d80c0c2103e05160463ebaf6b0fbba944f",
+      "size": 1743,
+      "author": "Card Engine Studio",
+      "tags": [
+        "starter",
+        "two players",
+        "turns"
+      ]
+    },
+    {
       "id": "translation-sheet",
       "name": "Translation Sheet",
       "type": "plugin",
@@ -774,6 +882,21 @@
       "permissions": [
         "project:read",
         "file:save"
+      ]
+    },
+    {
+      "name": "Triad Duel",
+      "description": "Two players place five cards each on a three by three grid and capture neighbours with higher sides. Also comes with Studio.",
+      "id": "triad-duel",
+      "type": "template",
+      "version": "1.0.0",
+      "file": "templates/triad-duel.cengine-project",
+      "sha256": "66ddd68fba9f8509601dab20313a958b8b81c762c847c96b25c2acfc6d66c120",
+      "size": 7469,
+      "author": "Card Engine Studio",
+      "tags": [
+        "complete game",
+        "two players"
       ]
     },
     {
@@ -811,6 +934,22 @@
         "compact"
       ],
       "preview": "previews/violet-ledger-screens.jpg"
+    },
+    {
+      "name": "Wellspring Duel",
+      "description": "Two players tap wellsprings to cast creatures and spells, answer on the stack and fight each turn. Also comes with Studio.",
+      "id": "wellspring-duel",
+      "type": "template",
+      "version": "1.0.0",
+      "file": "templates/wellspring-duel.cengine-project",
+      "sha256": "eaf11dfb0f42cc0b605e599e58e1b52932cfb6fd09e4fa5166e566ae479fa4fe",
+      "size": 472692,
+      "author": "Card Engine Studio",
+      "tags": [
+        "complete game",
+        "two players",
+        "combat"
+      ]
     }
   ],
   "description": "Themes, project templates and plugins for Card Engine Studio."

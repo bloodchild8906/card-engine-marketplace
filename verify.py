@@ -24,10 +24,12 @@ for item in catalog['items']:
             assert {a['surface'] for a in p['artwork']}=={'login','splash'}
             for a in p['artwork']:
                 asset=a['asset']
+                if isinstance(asset['data'],dict): continue  # Studio's own packer keeps the picture as a separate, checked file.
                 assert hashlib.sha256(base64.b64decode(asset['data'].split(',')[1])).hexdigest()==asset['sha256']
         if item['type']=='plugin' and key!='deck-report':
             scripts[key]=p['script']
-        if item['type']=='template':
+        # tools/install-all.cjs checks the project types that Studio itself packs.
+        if item['type']=='template' and (item['author']!='Card Engine Studio' or key=='harvest-market'):
             a=p['archive']
             assert hashlib.sha256(json.dumps(a['payload'],separators=(',',':')).encode()).hexdigest()==a['sha256']
             projects[key]=a['payload']
