@@ -1,0 +1,27 @@
+name: Marketplace review
+on:
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  catalog:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - name: Check packages against the target catalog
+        if: github.event_name == 'pull_request'
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+        run: |
+          git show "$BASE:cengine-marketplace.json" > "$RUNNER_TEMP/base.json"
+          git show "$BASE:tools/check_submission.py" > "$RUNNER_TEMP/check.py"
+          python3 -I "$RUNNER_TEMP/check.py" --base "$RUNNER_TEMP/base.json"
+      - name: Check current catalog
+        if: github.event_name == 'workflow_dispatch'
+        run: python3 -I tools/check_submission.py

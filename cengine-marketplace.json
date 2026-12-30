@@ -3,19 +3,199 @@
   "name": "Card Engine Marketplace",
   "items": [
     {
-      "name": "Copper Table",
-      "id": "copper-table",
-      "type": "theme",
+      "id": "beacon-fleet",
+      "name": "Beacon Fleet",
+      "type": "template",
       "version": "1.0.0",
-      "file": "themes/copper-table.cengine-theme",
-      "sha256": "6c9f3c633fd3ca63b92727e37337cdf8dbe84f586518e51157ccb510ee701c09",
-      "size": 680,
+      "author": "Marketplace Toolkit",
+      "description": "Scout and Frigate decks with Cost and Hull. Eight cards and two layouts. Manual playtest guide included in repository.",
+      "file": "templates/beacon-fleet.cengine-project",
+      "size": 1177,
+      "sha256": "68fb874014913c429007b7d151e7e5d004b9d66929c906c5a58dfa51e89b97ca",
+      "tags": [
+        "starter",
+        "hull"
+      ]
+    },
+    {
+      "name": "Blank project",
+      "description": "Start with empty card, board and rule libraries. Also comes with Studio.",
+      "id": "blank-project",
+      "type": "template",
+      "version": "1.0.0",
+      "file": "templates/blank-project.cengine-project",
+      "sha256": "ee39d9c399134304f58ec74d14f6a1db0ab577b1af6314653ca9f3b1b93dfd4e",
+      "size": 700,
       "author": "Card Engine Studio",
-      "description": "A warm dark theme with copper accents and serif headings.",
-      "preview": "previews/copper-table.jpg",
+      "tags": [
+        "starter",
+        "empty"
+      ]
+    },
+    {
+      "id": "bramble-feast",
+      "name": "Bramble Feast",
+      "type": "template",
+      "version": "1.0.0",
+      "author": "Marketplace Toolkit",
+      "description": "Fruit and Spice decks with Cost and Flavor. Eight cards and two layouts. Manual playtest guide included in repository.",
+      "file": "templates/bramble-feast.cengine-project",
+      "size": 1174,
+      "sha256": "c8e251c3005c7764ece540dac4b1713ae2f5627a14e6de46c15fe1091db8edf9",
+      "tags": [
+        "starter",
+        "flavor"
+      ]
+    },
+    {
+      "id": "card-audit",
+      "name": "Card Audit",
+      "type": "plugin",
+      "version": "1.0.0",
+      "author": "Marketplace Toolkit",
+      "description": "Find missing types, required values, invalid numbers, broken deck links and counts.",
+      "file": "plugins/card-audit.cengine-plugin",
+      "size": 2251,
+      "sha256": "530c086c9fa54961d95ac6151b3f6601b21adc25cab4e7529df265a89e96df5b",
+      "tags": [
+        "csv",
+        "card",
+        "audit"
+      ],
+      "permissions": [
+        "project:read",
+        "file:save"
+      ]
+    },
+    {
+      "id": "change-log",
+      "name": "Change Log",
+      "type": "plugin",
+      "version": "1.0.0",
+      "author": "Marketplace Toolkit",
+      "description": "Open before editing. Refresh to compare card values, types and abilities with the opening snapshot.",
+      "file": "plugins/change-log.cengine-plugin",
+      "size": 2430,
+      "sha256": "744899fedc1c134cf7b721a16025479974dc4b117b6d78f74aeede560af291b0",
+      "tags": [
+        "csv",
+        "change",
+        "log"
+      ],
+      "permissions": [
+        "project:read",
+        "file:save"
+      ]
+    },
+    {
+      "id": "clockwork-cup",
+      "name": "Clockwork Cup",
+      "type": "template",
+      "version": "1.0.0",
+      "author": "Marketplace Toolkit",
+      "description": "Motor and Frame decks with Cost and Speed. Eight cards and two layouts. Manual playtest guide included in repository.",
+      "file": "templates/clockwork-cup.cengine-project",
+      "size": 1177,
+      "sha256": "e21369678a9ec30ef125c0fdf5e9d3a777947fa0b6ccb219db193268ba67995d",
+      "tags": [
+        "starter",
+        "speed"
+      ]
+    },
+    {
+      "id": "copper-table",
+      "name": "Copper Table",
+      "type": "theme",
+      "version": "1.1.0",
+      "author": "Card Engine Studio",
+      "description": "A warm dark theme with copper accents and serif headings. Includes project login layout, splash screen and embedded artwork.",
+      "file": "themes/copper-table.cengine-theme",
+      "size": 4369,
+      "sha256": "2e2a1297a9937330bbba7dc31e81993b5832d7673525cf8e030b9ac791823b12",
       "tags": [
         "dark",
         "warm"
+      ],
+      "preview": "previews/copper-table-screens.jpg"
+    },
+    {
+      "id": "copy-limits",
+      "name": "Copy Limits",
+      "type": "plugin",
+      "version": "1.0.0",
+      "author": "Marketplace Toolkit",
+      "description": "Check total copies of each card ID against your chosen deck limit.",
+      "file": "plugins/copy-limits.cengine-plugin",
+      "size": 2260,
+      "sha256": "840bada1189acfe95a6a3848c81b73c957f70a5d8020957b8458d1d67e1226d2",
+      "tags": [
+        "csv",
+        "copy",
+        "limits"
+      ],
+      "permissions": [
+        "project:read",
+        "file:save"
+      ]
+    },
+    {
+      "id": "cost-curve",
+      "name": "Cost Curve",
+      "type": "plugin",
+      "version": "1.0.0",
+      "author": "Marketplace Toolkit",
+      "description": "Compare copy-weighted cost distributions by deck. Missing costs appear as Unknown.",
+      "file": "plugins/cost-curve.cengine-plugin",
+      "size": 2218,
+      "sha256": "c86d1eaf9fc2cac5054d271fbf7f0e6466050b804fb1778367b0791c11dbfa48",
+      "tags": [
+        "csv",
+        "cost",
+        "curve"
+      ],
+      "permissions": [
+        "project:read",
+        "file:save"
+      ]
+    },
+    {
+      "id": "deck-distance",
+      "name": "Deck Distance",
+      "type": "plugin",
+      "version": "1.0.0",
+      "author": "Marketplace Toolkit",
+      "description": "Rank deck pairs by copy-weighted Jaccard similarity. A higher percentage means more similar lists.",
+      "file": "plugins/deck-distance.cengine-plugin",
+      "size": 2272,
+      "sha256": "2a968c6c8eb3acb37dbda4cd9e9ece2ea5b22880d91a804235f4f4b893797c7a",
+      "tags": [
+        "csv",
+        "deck",
+        "distance"
+      ],
+      "permissions": [
+        "project:read",
+        "file:save"
+      ]
+    },
+    {
+      "id": "deck-overlap",
+      "name": "Deck Overlap",
+      "type": "plugin",
+      "version": "1.0.0",
+      "author": "Marketplace Toolkit",
+      "description": "Identify cards shared between decks and see where else each is used.",
+      "file": "plugins/deck-overlap.cengine-plugin",
+      "size": 2126,
+      "sha256": "abc7e4ec95720bcee581a8f039fb78c47b47fd43b954e8eccc32828e11a604f8",
+      "tags": [
+        "csv",
+        "deck",
+        "overlap"
+      ],
+      "permissions": [
+        "project:read",
+        "file:save"
       ]
     },
     {
@@ -38,6 +218,150 @@
       ]
     },
     {
+      "id": "deep-orbit",
+      "name": "Deep Orbit",
+      "type": "theme",
+      "version": "1.1.0",
+      "author": "Marketplace Toolkit",
+      "description": "Dark workspace with mono headings, size 14 text and a compact ribbon. Includes project login layout, splash screen and embedded artwork.",
+      "file": "themes/deep-orbit.cengine-theme",
+      "size": 4356,
+      "sha256": "5f80e947ead1dc713a6bbef502a4b4b93c022d716248530e7bda0367bc2a2694",
+      "tags": [
+        "dark",
+        "compact"
+      ],
+      "preview": "previews/deep-orbit-screens.jpg"
+    },
+    {
+      "id": "dominance-review",
+      "name": "Dominance Review",
+      "type": "plugin",
+      "version": "1.0.0",
+      "author": "Marketplace Toolkit",
+      "description": "Find same-type alternatives with lower or equal cost and equal or higher numeric stats. Check abilities manually.",
+      "file": "plugins/dominance-review.cengine-plugin",
+      "size": 2368,
+      "sha256": "eeddec7f258a191e8fd089a2524e190c957643e4d868390c804543ac4ba238bf",
+      "tags": [
+        "csv",
+        "dominance",
+        "review"
+      ],
+      "permissions": [
+        "project:read",
+        "file:save"
+      ]
+    },
+    {
+      "id": "draft-paper",
+      "name": "Draft Paper",
+      "type": "theme",
+      "version": "1.1.0",
+      "author": "Marketplace Toolkit",
+      "description": "Light workspace with serif headings, size 16 text and a comfortable ribbon. Includes project login layout, splash screen and embedded artwork.",
+      "file": "themes/draft-paper.cengine-theme",
+      "size": 4365,
+      "sha256": "217b5ffe43f00b3c91eb41219f0ea114f73923a5b0a6eb09eb493bf4fb4fb09c",
+      "tags": [
+        "light",
+        "comfortable"
+      ],
+      "preview": "previews/draft-paper-screens.jpg"
+    },
+    {
+      "id": "draw-diversity",
+      "name": "Draw Diversity",
+      "type": "plugin",
+      "version": "1.0.0",
+      "author": "Marketplace Toolkit",
+      "description": "Estimate unique card IDs and duplicate draws without replacement.",
+      "file": "plugins/draw-diversity.cengine-plugin",
+      "size": 2400,
+      "sha256": "1e64bb584c484f59de1ba0b4c78475b9a57d387c2e59dde7e4cfad3cefd6421e",
+      "tags": [
+        "csv",
+        "draw",
+        "diversity"
+      ],
+      "permissions": [
+        "project:read",
+        "file:save"
+      ]
+    },
+    {
+      "id": "draw-odds",
+      "name": "Draw Odds",
+      "type": "plugin",
+      "version": "1.0.0",
+      "author": "Marketplace Toolkit",
+      "description": "Chance of drawing at least one copy in a random hand without replacement.",
+      "file": "plugins/draw-odds.cengine-plugin",
+      "size": 2233,
+      "sha256": "b31769a2228f2adcf6746f57f65cf4b8f106d22ba0a01410ed9586915b6c4c2a",
+      "tags": [
+        "csv",
+        "draw",
+        "odds"
+      ],
+      "permissions": [
+        "project:read",
+        "file:save"
+      ]
+    },
+    {
+      "id": "ember-code",
+      "name": "Ember Code",
+      "type": "theme",
+      "version": "1.1.0",
+      "author": "Marketplace Toolkit",
+      "description": "Dark workspace with mono headings, size 14 text and a compact ribbon. Includes project login layout, splash screen and embedded artwork.",
+      "file": "themes/ember-code.cengine-theme",
+      "size": 4355,
+      "sha256": "2207ff0966f56c7c846771ef88d91f6c72b62720f7b245fc2b2d6e5873d2622b",
+      "tags": [
+        "dark",
+        "compact"
+      ],
+      "preview": "previews/ember-code-screens.jpg"
+    },
+    {
+      "id": "hand-tester",
+      "name": "Hand Tester",
+      "type": "plugin",
+      "version": "1.0.0",
+      "author": "Marketplace Toolkit",
+      "description": "Draw a random sample from each deck without replacement. Refresh to deal again.",
+      "file": "plugins/hand-tester.cengine-plugin",
+      "size": 2333,
+      "sha256": "a6607b4d46eded313bc83d3fe8bbfcd6672294050ea387c28e500f129565dfaf",
+      "tags": [
+        "csv",
+        "hand",
+        "tester"
+      ],
+      "permissions": [
+        "project:read",
+        "file:save"
+      ]
+    },
+    {
+      "name": "Harbor Ink",
+      "id": "harbor-ink",
+      "type": "theme",
+      "version": "1.0.0",
+      "file": "themes/harbor-ink.cengine-theme",
+      "sha256": "e298ed1fae9f9085d0f94d9d7c668c3eb40ed9a51839e2a03a3f8502055a9403",
+      "size": 4378,
+      "author": "Card Engine Studio",
+      "tags": [
+        "dark",
+        "compact"
+      ],
+      "description": "The dark teal theme that comes with Studio, with serif headings and the project files on the right. Adds a login layout, splash screen and artwork.",
+      "preview": "previews/harbor-ink-screens.jpg"
+    },
+    {
       "name": "Harvest Market",
       "description": "A small set of market goods with cost and points, one card layout and a shared deck. Add your own rules and board.",
       "id": "harvest-market",
@@ -50,6 +374,581 @@
       "tags": [
         "starter",
         "two players"
+      ]
+    },
+    {
+      "id": "ink-exchange",
+      "name": "Ink Exchange",
+      "type": "template",
+      "version": "1.0.0",
+      "author": "Marketplace Toolkit",
+      "description": "Print and Dye decks with Cost and Prestige. Eight cards and two layouts. Manual playtest guide included in repository.",
+      "file": "templates/ink-exchange.cengine-project",
+      "size": 1176,
+      "sha256": "8b1caa328a5eaa9ca2c0c023bcb8883f23fda0443ede1f08b1499c629458846f",
+      "tags": [
+        "starter",
+        "prestige"
+      ]
+    },
+    {
+      "id": "iron-forge",
+      "name": "Iron Forge",
+      "type": "theme",
+      "version": "1.1.0",
+      "author": "Marketplace Toolkit",
+      "description": "Dark workspace with system headings, size 18 text and a comfortable ribbon. Includes project login layout, splash screen and embedded artwork.",
+      "file": "themes/iron-forge.cengine-theme",
+      "size": 4369,
+      "sha256": "a891fbc5ebde9da65d69b3f95c92ec357d176f71b17bdd3f71451f9c368f6a82",
+      "tags": [
+        "dark",
+        "comfortable"
+      ],
+      "preview": "previews/iron-forge-screens.jpg"
+    },
+    {
+      "id": "jade-mist",
+      "name": "Jade Mist",
+      "type": "theme",
+      "version": "1.1.0",
+      "author": "Marketplace Toolkit",
+      "description": "Light workspace with system headings, size 16 text and a comfortable ribbon. Includes project login layout, splash screen and embedded artwork.",
+      "file": "themes/jade-mist.cengine-theme",
+      "size": 4261,
+      "sha256": "d177528b0ebdd76aed5b825cc7724de531a2c35e899434192692a251fb3f6e1d",
+      "tags": [
+        "light",
+        "comfortable"
+      ],
+      "preview": "previews/jade-mist-screens.jpg"
+    },
+    {
+      "id": "keyword-miner",
+      "name": "Keyword Miner",
+      "type": "plugin",
+      "version": "1.0.0",
+      "author": "Marketplace Toolkit",
+      "description": "Find repeated word sequences across distinct cards for possible rules keywords.",
+      "file": "plugins/keyword-miner.cengine-plugin",
+      "size": 2400,
+      "sha256": "e99a17250f0573683d94b7e52da7dc312745a9dade1a17133f64095ef565e48d",
+      "tags": [
+        "csv",
+        "keyword",
+        "miner"
+      ],
+      "permissions": [
+        "project:read",
+        "file:save"
+      ]
+    },
+    {
+      "id": "lantern-watch",
+      "name": "Lantern Watch",
+      "type": "template",
+      "version": "1.0.0",
+      "author": "Marketplace Toolkit",
+      "description": "Lamp and Spirit decks with Cost and Light. Eight cards and two layouts. Manual playtest guide included in repository.",
+      "file": "templates/lantern-watch.cengine-project",
+      "size": 1172,
+      "sha256": "2c3d9ea7f9ee728a78a444106c2f23f6e61b9adbd87835c0fe5a679f653f3e8d",
+      "tags": [
+        "starter",
+        "light"
+      ]
+    },
+    {
+      "id": "match-sample-size",
+      "name": "Match Sample Size",
+      "type": "plugin",
+      "version": "1.0.0",
+      "author": "Marketplace Toolkit",
+      "description": "Estimate games per deck pairing for a 95% normal approximation near a 50% win rate. Assumes independent binary outcomes.",
+      "file": "plugins/match-sample-size.cengine-plugin",
+      "size": 2314,
+      "sha256": "c288d65e1ed552beddd3eb4cf23f4ddb21c9c8dea884cb9156b63bbd0c72b228",
+      "tags": [
+        "csv",
+        "match",
+        "sample",
+        "size"
+      ],
+      "permissions": [
+        "project:read",
+        "file:save"
+      ]
+    },
+    {
+      "id": "midnight-plum",
+      "name": "Midnight Plum",
+      "type": "theme",
+      "version": "1.1.0",
+      "author": "Marketplace Toolkit",
+      "description": "Dark workspace with serif headings, size 16 text and a comfortable ribbon. Includes project login layout, splash screen and embedded artwork.",
+      "file": "themes/midnight-plum.cengine-theme",
+      "size": 4370,
+      "sha256": "fa0a44d82799fb300afab0f3d29fa8d26548660eb9e108b3fa0c3c49a505482e",
+      "tags": [
+        "dark",
+        "comfortable"
+      ],
+      "preview": "previews/midnight-plum-screens.jpg"
+    },
+    {
+      "id": "name-collisions",
+      "name": "Name Collisions",
+      "type": "plugin",
+      "version": "1.0.0",
+      "author": "Marketplace Toolkit",
+      "description": "Find repeated card names despite differences in case, spacing and Unicode forms.",
+      "file": "plugins/name-collisions.cengine-plugin",
+      "size": 2147,
+      "sha256": "39dce8199671019de803763b1309424f4c378de31da2d364eb19287385c08707",
+      "tags": [
+        "csv",
+        "name",
+        "collisions"
+      ],
+      "permissions": [
+        "project:read",
+        "file:save"
+      ]
+    },
+    {
+      "id": "night-courier",
+      "name": "Night Courier",
+      "type": "template",
+      "version": "1.0.0",
+      "author": "Marketplace Toolkit",
+      "description": "Parcel and Route decks with Cost and Reward. Eight cards and two layouts. Manual playtest guide included in repository.",
+      "file": "templates/night-courier.cengine-project",
+      "size": 1165,
+      "sha256": "afc9704c1ccc3b361ac14553293cdd3a1111a8a1d0bfc3c0ab19453c44ac97cb",
+      "tags": [
+        "starter",
+        "reward"
+      ]
+    },
+    {
+      "id": "orchid-night",
+      "name": "Orchid Night",
+      "type": "theme",
+      "version": "1.1.0",
+      "author": "Marketplace Toolkit",
+      "description": "Dark workspace with serif headings, size 16 text and a comfortable ribbon. Includes project login layout, splash screen and embedded artwork.",
+      "file": "themes/orchid-night.cengine-theme",
+      "size": 4362,
+      "sha256": "79ce986084ebc5e0562534d933383f5a065abbbb3f0fe120c3ccda041bf80693",
+      "tags": [
+        "dark",
+        "comfortable"
+      ],
+      "preview": "previews/orchid-night-screens.jpg"
+    },
+    {
+      "id": "pine-trail",
+      "name": "Pine Trail",
+      "type": "theme",
+      "version": "1.1.0",
+      "author": "Marketplace Toolkit",
+      "description": "Dark workspace with humanist headings, size 15 text and a comfortable ribbon. Includes project login layout, splash screen and embedded artwork.",
+      "file": "themes/pine-trail.cengine-theme",
+      "size": 4362,
+      "sha256": "419915e67e41144aef934cabdc14dc0e188c5cda60ff7e54b6e9f22801644ff3",
+      "tags": [
+        "dark",
+        "comfortable"
+      ],
+      "preview": "previews/pine-trail-screens.jpg"
+    },
+    {
+      "id": "polar-day",
+      "name": "Polar Day",
+      "type": "theme",
+      "version": "1.1.0",
+      "author": "Marketplace Toolkit",
+      "description": "Light workspace with system headings, size 14 text and a compact ribbon. Includes project login layout, splash screen and embedded artwork.",
+      "file": "themes/polar-day.cengine-theme",
+      "size": 4256,
+      "sha256": "02cf9f3128f1af3b1fcd6ac6b73bc636656f386f0d5332e00619577e095342de",
+      "tags": [
+        "light",
+        "compact"
+      ],
+      "preview": "previews/polar-day-screens.jpg"
+    },
+    {
+      "id": "print-list",
+      "name": "Print List",
+      "type": "plugin",
+      "version": "1.0.0",
+      "author": "Marketplace Toolkit",
+      "description": "Total copies across all decks and find unused cards before printing.",
+      "file": "plugins/print-list.cengine-plugin",
+      "size": 2098,
+      "sha256": "27dfc059a4830f00eaaa93146bf1860179f181365753bd6619ab7a085e940094",
+      "tags": [
+        "csv",
+        "print",
+        "list"
+      ],
+      "permissions": [
+        "project:read",
+        "file:save"
+      ]
+    },
+    {
+      "id": "reef-rescue",
+      "name": "Reef Rescue",
+      "type": "template",
+      "version": "1.0.0",
+      "author": "Marketplace Toolkit",
+      "description": "Coral and Reef decks with Cost and Shelter. Eight cards and two layouts. Manual playtest guide included in repository.",
+      "file": "templates/reef-rescue.cengine-project",
+      "size": 1153,
+      "sha256": "ddfc96d40b5c06635113a7808631d4c3108eeedc340752453b8dbf071b5e0175",
+      "tags": [
+        "starter",
+        "shelter"
+      ]
+    },
+    {
+      "id": "rose-quartz",
+      "name": "Rose Quartz",
+      "type": "theme",
+      "version": "1.1.0",
+      "author": "Marketplace Toolkit",
+      "description": "Light workspace with humanist headings, size 15 text and a comfortable ribbon. Includes project login layout, splash screen and embedded artwork.",
+      "file": "themes/rose-quartz.cengine-theme",
+      "size": 4362,
+      "sha256": "2feb78aa74f4ab5fef7866540ecb15c4a9e994efbef259d376b627b49a1bb7cc",
+      "tags": [
+        "light",
+        "comfortable"
+      ],
+      "preview": "previews/rose-quartz-screens.jpg"
+    },
+    {
+      "name": "Sample project",
+      "description": "An original two-seat card game with a board, turn rules, and two starter decks. Also comes with Studio.",
+      "id": "sample-project",
+      "type": "template",
+      "version": "1.0.0",
+      "file": "templates/sample-project.cengine-project",
+      "sha256": "0689a84bed3b9c144de379d093fbfa7a32e43f72b11a0bf412ab7add91ab2c19",
+      "size": 2049,
+      "author": "Card Engine Studio",
+      "tags": [
+        "starter",
+        "two players",
+        "decks"
+      ]
+    },
+    {
+      "id": "seat-crossover",
+      "name": "Seat Crossover",
+      "type": "plugin",
+      "version": "1.0.0",
+      "author": "Marketplace Toolkit",
+      "description": "Plan four games per deck pairing to separate seat and pilot effects. Record results in the CSV.",
+      "file": "plugins/seat-crossover.cengine-plugin",
+      "size": 2201,
+      "sha256": "fe8d458b6170602270247e79ad1413fa579cda62839fa8570588a72f0e7316bd",
+      "tags": [
+        "csv",
+        "seat",
+        "crossover"
+      ],
+      "permissions": [
+        "project:read",
+        "file:save"
+      ]
+    },
+    {
+      "id": "shared-collection",
+      "name": "Shared Collection",
+      "type": "plugin",
+      "version": "1.0.0",
+      "author": "Marketplace Toolkit",
+      "description": "Minimum inventory to build any chosen number of distinct decks simultaneously.",
+      "file": "plugins/shared-collection.cengine-plugin",
+      "size": 2357,
+      "sha256": "b120c6c1605beb94db2e74d6218fea9f180d943933f83e0c91005b5c8fd10404",
+      "tags": [
+        "csv",
+        "shared",
+        "collection"
+      ],
+      "permissions": [
+        "project:read",
+        "file:save"
+      ]
+    },
+    {
+      "name": "Shared tabletop",
+      "description": "Start with a shared pile without assuming life or mana. Also comes with Studio.",
+      "id": "shared-tabletop",
+      "type": "template",
+      "version": "1.0.0",
+      "file": "templates/shared-tabletop.cengine-project",
+      "sha256": "c376d1fb36d315b3178eacbb127324bf109904df0aacfae806dfa269625b3b57",
+      "size": 1029,
+      "author": "Card Engine Studio",
+      "tags": [
+        "starter",
+        "tabletop"
+      ]
+    },
+    {
+      "id": "signal-black",
+      "name": "Signal Black",
+      "type": "theme",
+      "version": "1.1.0",
+      "author": "Marketplace Toolkit",
+      "description": "Dark workspace with system headings, size 18 text and a comfortable ribbon. Includes project login layout, splash screen and embedded artwork.",
+      "file": "themes/signal-black.cengine-theme",
+      "size": 4368,
+      "sha256": "226f1e2971437399ea76b4a0b770f0b10866e31af54ce56c3af89aebc25b15eb",
+      "tags": [
+        "dark",
+        "comfortable"
+      ],
+      "preview": "previews/signal-black-screens.jpg"
+    },
+    {
+      "id": "sky-orchard",
+      "name": "Sky Orchard",
+      "type": "template",
+      "version": "1.0.0",
+      "author": "Marketplace Toolkit",
+      "description": "Seed and Cloud decks with Cost and Yield. Eight cards and two layouts. Manual playtest guide included in repository.",
+      "file": "templates/sky-orchard.cengine-project",
+      "size": 1171,
+      "sha256": "d73a0329f97751ccef8ba8fb548e20d2971c4f2ba007c64e82bfcb67b3b0b6e3",
+      "tags": [
+        "starter",
+        "yield"
+      ]
+    },
+    {
+      "id": "sleeve-budget",
+      "name": "Sleeve Budget",
+      "type": "plugin",
+      "version": "1.0.0",
+      "author": "Marketplace Toolkit",
+      "description": "Plan sleeve purchases by canvas size with spare stock. Confirm physical dimensions before ordering.",
+      "file": "plugins/sleeve-budget.cengine-plugin",
+      "size": 2437,
+      "sha256": "62ecc27d7952393fd1c69c144f726bf56b59ba7a456ca9043c1e781731cf0766",
+      "tags": [
+        "csv",
+        "sleeve",
+        "budget"
+      ],
+      "permissions": [
+        "project:read",
+        "file:save"
+      ]
+    },
+    {
+      "name": "Snap",
+      "description": "Two players turn cards onto one pile. Anyone may call at any time, and a wrong call costs a card. Also comes with Studio.",
+      "id": "snap",
+      "type": "template",
+      "version": "1.0.0",
+      "file": "templates/snap.cengine-project",
+      "sha256": "13c18f08bba1811ec2986eb17e99fa5a22dc989b5729e1dc8cd12da35cd4f7c8",
+      "size": 8123,
+      "author": "Card Engine Studio",
+      "tags": [
+        "complete game",
+        "two players"
+      ]
+    },
+    {
+      "id": "solar-sand",
+      "name": "Solar Sand",
+      "type": "theme",
+      "version": "1.1.0",
+      "author": "Marketplace Toolkit",
+      "description": "Light workspace with humanist headings, size 15 text and a comfortable ribbon. Includes project login layout, splash screen and embedded artwork.",
+      "file": "themes/solar-sand.cengine-theme",
+      "size": 4360,
+      "sha256": "b46f6ed62a32dc17e2c340c0c82fb18fd5faefae370bb3c2dc6eda31dcda43f2",
+      "tags": [
+        "light",
+        "comfortable"
+      ],
+      "preview": "previews/solar-sand-screens.jpg"
+    },
+    {
+      "name": "Solitaire",
+      "description": "Klondike patience for one player. The server deals, checks every move and hides face-down cards. Also comes with Studio.",
+      "id": "solitaire",
+      "type": "template",
+      "version": "1.0.0",
+      "file": "templates/solitaire.cengine-project",
+      "sha256": "159c4008196266a70c8bfa9004463875d2560a0a9b2e82bf7f3a89e4c5a77597",
+      "size": 9053,
+      "author": "Card Engine Studio",
+      "tags": [
+        "complete game",
+        "one player"
+      ]
+    },
+    {
+      "id": "stat-efficiency",
+      "name": "Stat Efficiency",
+      "type": "plugin",
+      "version": "1.0.0",
+      "author": "Marketplace Toolkit",
+      "description": "Rank numeric stats per cost within each card type. Only positive costs qualify.",
+      "file": "plugins/stat-efficiency.cengine-plugin",
+      "size": 2255,
+      "sha256": "c2cc7fc0f9a12daa0a5e1bd15cc0cbe59916bdffc69eda6bdafea7e917425546",
+      "tags": [
+        "csv",
+        "stat",
+        "efficiency"
+      ],
+      "permissions": [
+        "project:read",
+        "file:save"
+      ]
+    },
+    {
+      "id": "summit-relay",
+      "name": "Summit Relay",
+      "type": "template",
+      "version": "1.0.0",
+      "author": "Marketplace Toolkit",
+      "description": "Trail and Climb decks with Cost and Distance. Eight cards and two layouts. Manual playtest guide included in repository.",
+      "file": "templates/summit-relay.cengine-project",
+      "size": 1169,
+      "sha256": "fd1a08a27ac6092ce4e97adbf56831e0ad55b97a62723378b20f300435c21d14",
+      "tags": [
+        "starter",
+        "distance"
+      ]
+    },
+    {
+      "id": "tidal-glass",
+      "name": "Tidal Glass",
+      "type": "theme",
+      "version": "1.1.0",
+      "author": "Marketplace Toolkit",
+      "description": "Dark workspace with humanist headings, size 15 text and a comfortable ribbon. Includes project login layout, splash screen and embedded artwork.",
+      "file": "themes/tidal-glass.cengine-theme",
+      "size": 4363,
+      "sha256": "dd549b4d7446d9d1e8e7b65d642af4abd4cc0f97d78eba84bcb58513b2b9e736",
+      "tags": [
+        "dark",
+        "comfortable"
+      ],
+      "preview": "previews/tidal-glass-screens.jpg"
+    },
+    {
+      "name": "Trading card game",
+      "description": "Start with a playmat, standard turn and resource example. Also comes with Studio.",
+      "id": "trading-card-game",
+      "type": "template",
+      "version": "1.0.0",
+      "file": "templates/trading-card-game.cengine-project",
+      "sha256": "131d1983daac7b28c815118f0e43e9d80c0c2103e05160463ebaf6b0fbba944f",
+      "size": 1743,
+      "author": "Card Engine Studio",
+      "tags": [
+        "starter",
+        "two players",
+        "turns"
+      ]
+    },
+    {
+      "id": "translation-sheet",
+      "name": "Translation Sheet",
+      "type": "plugin",
+      "version": "1.0.0",
+      "author": "Marketplace Toolkit",
+      "description": "Export nonnumeric text values with stable card IDs and a blank translation column.",
+      "file": "plugins/translation-sheet.cengine-plugin",
+      "size": 2085,
+      "sha256": "321914b5e03952b8c18198c8fd7ce8f8cd84c61b2e26f52d2b8ca64d4e94dbeb",
+      "tags": [
+        "csv",
+        "translation",
+        "sheet"
+      ],
+      "permissions": [
+        "project:read",
+        "file:save"
+      ]
+    },
+    {
+      "name": "Triad Duel",
+      "description": "Two players place five cards each on a three by three grid and capture neighbours with higher sides. Also comes with Studio.",
+      "id": "triad-duel",
+      "type": "template",
+      "version": "1.0.0",
+      "file": "templates/triad-duel.cengine-project",
+      "sha256": "66ddd68fba9f8509601dab20313a958b8b81c762c847c96b25c2acfc6d66c120",
+      "size": 7469,
+      "author": "Card Engine Studio",
+      "tags": [
+        "complete game",
+        "two players"
+      ]
+    },
+    {
+      "id": "type-odds",
+      "name": "Type Odds",
+      "type": "plugin",
+      "version": "1.0.0",
+      "author": "Marketplace Toolkit",
+      "description": "Compare chances of zero, one or multiple cards of each type in a random hand.",
+      "file": "plugins/type-odds.cengine-plugin",
+      "size": 2424,
+      "sha256": "c4ccf99a968af8a943aa624319bda3f2c69968cb9907cdd9fd5ae6d3875041e1",
+      "tags": [
+        "csv",
+        "type",
+        "odds"
+      ],
+      "permissions": [
+        "project:read",
+        "file:save"
+      ]
+    },
+    {
+      "id": "violet-ledger",
+      "name": "Violet Ledger",
+      "type": "theme",
+      "version": "1.1.0",
+      "author": "Marketplace Toolkit",
+      "description": "Light workspace with mono headings, size 14 text and a compact ribbon. Includes project login layout, splash screen and embedded artwork.",
+      "file": "themes/violet-ledger.cengine-theme",
+      "size": 4359,
+      "sha256": "b3fbef228eb8e8bec40bc8252c4be97b00d0ca3a5dbdbb2f3dc1a544916d75f7",
+      "tags": [
+        "light",
+        "compact"
+      ],
+      "preview": "previews/violet-ledger-screens.jpg"
+    },
+    {
+      "name": "Wellspring Duel",
+      "description": "Two players tap wellsprings to cast creatures and spells, answer on the stack and fight each turn. Also comes with Studio.",
+      "id": "wellspring-duel",
+      "type": "template",
+      "version": "1.0.0",
+      "file": "templates/wellspring-duel.cengine-project",
+      "sha256": "eaf11dfb0f42cc0b605e599e58e1b52932cfb6fd09e4fa5166e566ae479fa4fe",
+      "size": 472692,
+      "author": "Card Engine Studio",
+      "tags": [
+        "complete game",
+        "two players",
+        "combat"
       ]
     }
   ],
