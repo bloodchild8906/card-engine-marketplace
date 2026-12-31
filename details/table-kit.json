@@ -1,0 +1,21 @@
+{
+  "format": "cengine-item-details-v1",
+  "about": "Table Kit adds a Plugins tab to the toolbox of Screen Designer. Everything you place becomes part of your project, so the people you work with and the players of your game do not need this plugin.\n\n## Ready-made controls\n- Player panel: a name, a rank and a progress bar in one group\n- Table menu: Play, Decks and Back buttons that are already linked\n\n## Live controls\n- Countdown: counts down and follows its link when it reaches zero\n- Round: shows the round as dots, with a button for the next round\n\nSelect a live control to change its label, colour and numbers in the inspector. The countdown and the round belong to one player's screen. They do not change the rules or the clock of a match.\n\n## Styles\nBrass button, Felt panel and Quiet label are in the Plugin style list of every control.\n\n## Exported games\nThe live controls work in the browser player. Unity, Godot and Unreal exports stop and name the control, so that nothing is missing from your game without a warning.",
+  "changes": [
+    {
+      "version": "1.0.0",
+      "text": "First version."
+    }
+  ],
+  "links": [],
+  "screenshots": [
+    {
+      "file": "details/table-kit/1.png",
+      "caption": "The kit on a screen in Screen Designer"
+    },
+    {
+      "file": "details/table-kit/2.png",
+      "caption": "The countdown and the rounds in Screen Preview"
+    }
+  ]
+}

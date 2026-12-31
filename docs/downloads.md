@@ -52,7 +52,7 @@ Every item is its own file. In Studio, open **Marketplace** and choose **Install
 
 ## Plugins
 
-21 items. Choose **Marketplace > Installed > Install plugin from file**, then open a project and choose **Run**.
+23 items. Choose **Marketplace > Installed > Install plugin from file**, then open a project and choose **Run**. A plugin that adds screen controls or changes the welcome screen works as soon as it is installed.
 
 | Name | What it is | Version | Size |
 | --- | --- | --- | --- |
@@ -68,6 +68,7 @@ Every item is its own file. In Studio, open **Marketplace** and choose **Install
 | [Draw Odds](https://raw.githubusercontent.com/bloodchild8906/card-engine-marketplace/main/plugins/draw-odds.cengine-plugin) | Chance of drawing at least one copy in a random hand without replacement. | 1.0.0 | 2 KB |
 | [Hand Tester](https://raw.githubusercontent.com/bloodchild8906/card-engine-marketplace/main/plugins/hand-tester.cengine-plugin) | Draw a random sample from each deck without replacement. Refresh to deal again. | 1.0.0 | 2 KB |
 | [Keyword Miner](https://raw.githubusercontent.com/bloodchild8906/card-engine-marketplace/main/plugins/keyword-miner.cengine-plugin) | Find repeated word sequences across distinct cards for possible rules keywords. | 1.0.0 | 2 KB |
+| [Lantern Welcome](https://raw.githubusercontent.com/bloodchild8906/card-engine-marketplace/main/plugins/lantern-welcome.cengine-plugin) | Gives the welcome screen a warm evening look, quick links and a design prompt for each day. | 1.0.0 | 197 KB |
 | [Match Sample Size](https://raw.githubusercontent.com/bloodchild8906/card-engine-marketplace/main/plugins/match-sample-size.cengine-plugin) | Estimate games per deck pairing for a 95% normal approximation near a 50% win rate. Assumes independent binary outcomes. | 1.0.0 | 2 KB |
 | [Name Collisions](https://raw.githubusercontent.com/bloodchild8906/card-engine-marketplace/main/plugins/name-collisions.cengine-plugin) | Find repeated card names despite differences in case, spacing and Unicode forms. | 1.0.0 | 2 KB |
 | [Print List](https://raw.githubusercontent.com/bloodchild8906/card-engine-marketplace/main/plugins/print-list.cengine-plugin) | Total copies across all decks and find unused cards before printing. | 1.0.0 | 2 KB |
@@ -75,5 +76,6 @@ Every item is its own file. In Studio, open **Marketplace** and choose **Install
 | [Shared Collection](https://raw.githubusercontent.com/bloodchild8906/card-engine-marketplace/main/plugins/shared-collection.cengine-plugin) | Minimum inventory to build any chosen number of distinct decks simultaneously. | 1.0.0 | 2 KB |
 | [Sleeve Budget](https://raw.githubusercontent.com/bloodchild8906/card-engine-marketplace/main/plugins/sleeve-budget.cengine-plugin) | Plan sleeve purchases by canvas size with spare stock. Confirm physical dimensions before ordering. | 1.0.0 | 2 KB |
 | [Stat Efficiency](https://raw.githubusercontent.com/bloodchild8906/card-engine-marketplace/main/plugins/stat-efficiency.cengine-plugin) | Rank numeric stats per cost within each card type. Only positive costs qualify. | 1.0.0 | 2 KB |
+| [Table Kit](https://raw.githubusercontent.com/bloodchild8906/card-engine-marketplace/main/plugins/table-kit.cengine-plugin) | A player panel, a menu, three styles, a countdown and a round counter for Screen Designer. | 1.0.0 | 253 KB |
 | [Translation Sheet](https://raw.githubusercontent.com/bloodchild8906/card-engine-marketplace/main/plugins/translation-sheet.cengine-plugin) | Export nonnumeric text values with stable card IDs and a blank translation column. | 1.0.0 | 2 KB |
 | [Type Odds](https://raw.githubusercontent.com/bloodchild8906/card-engine-marketplace/main/plugins/type-odds.cengine-plugin) | Compare chances of zero, one or multiple cards of each type in a random hand. | 1.0.0 | 2 KB |

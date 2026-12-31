@@ -20,13 +20,14 @@ In Studio, open the **Marketplace**, choose an item and select **Install**. If t
 | `templates` | Starting points for a new project (`.cengine-project`) |
 | `plugins` | Tools that run in their own window (`.cengine-plugin`) |
 | `previews` | Pictures shown in the marketplace |
+| `details` | Detail pages with screenshots, for items that have one |
 | `cengine-marketplace.json` | The listing Studio reads, with a checksum for every file |
 
 Studio installs a file only when it matches the checksum in the listing. Plugins have no internet access and ask for permission before they are installed.
 
 ## Everything listed
 
-[All 55 downloads](docs/downloads.md): 16 themes, 18 project types and 21 plugins. Each one is a separate file and installs on its own. The theme and the eight project types that come with Studio are listed too.
+[All 57 downloads](docs/downloads.md): 16 themes, 18 project types and 23 plugins. Each one is a separate file and installs on its own. The theme and the eight project types that come with Studio are listed too.
 
 ## Choose a starting point
 

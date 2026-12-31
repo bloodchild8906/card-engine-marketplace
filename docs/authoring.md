@@ -28,6 +28,14 @@ The shared report.js supplies cards, decks, entries, type and ID maps, search, s
 
 Add a unique name and six-digit hex values to the palette list. Check text against surfaces and focus against selection in the generated preview and Studio. For a starter, supply two groups with four unique single-word names each. Keep the stat distinct from name, category and cost. Review the generated playtest table and open a fresh project to inspect bindings.
 
+## Plugins that add to Studio
+
+Table Kit adds controls to Screen Designer and Lantern Welcome changes the welcome screen. Their source is in the Studio repository, in `script-console/dev-tools/marketplace-example`. Pack them there, copy the files to `plugins`, then index. The index writes `details/<id>.json` with its screenshots and an `adds` field. Studio versions that cannot use such a plugin skip it because of that field, and still show every other item.
+
+## Set a license
+
+`node tools/license.cjs <license> --dry-run` shows how many items change. Without `--dry-run` it writes the license to the listing. `--author "Marketplace Toolkit"` limits it to one author. Packages stay the same, so no version goes up. Ask the owner which license to use.
+
 ## Items that come with Studio
 
 `tools/builtins.cjs` copies Studio's starter games, writes the three project types that exist only in Studio's code, and packs Harbor Ink with its previews. Run it again after a Studio release changes them, then index.

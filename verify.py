@@ -26,7 +26,7 @@ for item in catalog['items']:
                 asset=a['asset']
                 if isinstance(asset['data'],dict): continue  # Studio's own packer keeps the picture as a separate, checked file.
                 assert hashlib.sha256(base64.b64decode(asset['data'].split(',')[1])).hexdigest()==asset['sha256']
-        if item['type']=='plugin' and key!='deck-report':
+        if item['type']=='plugin' and key!='deck-report' and 'adds' not in item:
             scripts[key]=p['script']
         # tools/install-all.cjs checks the project types that Studio itself packs.
         if item['type']=='template' and (item['author']!='Card Engine Studio' or key=='harvest-market'):

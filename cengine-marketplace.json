@@ -459,6 +459,27 @@
       ]
     },
     {
+      "id": "lantern-welcome",
+      "name": "Lantern Welcome",
+      "version": "1.0.0",
+      "permissions": [],
+      "description": "Gives the welcome screen a warm evening look, quick links and a design prompt for each day.",
+      "author": "Card Engine Studio",
+      "adds": [
+        "welcome",
+        "welcome:code"
+      ],
+      "type": "plugin",
+      "file": "plugins/lantern-welcome.cengine-plugin",
+      "sha256": "26e7aa924024e1e404401318cfa417d2ba1d309f7b84662acfa8ba639b8eb79a",
+      "size": 202072,
+      "tags": [
+        "welcome",
+        "example"
+      ],
+      "preview": "previews/lantern-welcome.png"
+    },
+    {
       "id": "match-sample-size",
       "name": "Match Sample Size",
       "type": "plugin",
@@ -831,6 +852,27 @@
         "starter",
         "distance"
       ]
+    },
+    {
+      "id": "table-kit",
+      "name": "Table Kit",
+      "version": "1.0.0",
+      "permissions": [],
+      "description": "A player panel, a menu, three styles, a countdown and a round counter for Screen Designer.",
+      "author": "Card Engine Studio",
+      "adds": [
+        "screens",
+        "screens:code"
+      ],
+      "type": "plugin",
+      "file": "plugins/table-kit.cengine-plugin",
+      "sha256": "387718f08098a5b21f9877a157af616230b69e14c26598147f3aa0099e64f5d5",
+      "size": 258661,
+      "tags": [
+        "screens",
+        "controls"
+      ],
+      "preview": "previews/table-kit.png"
     },
     {
       "id": "tidal-glass",

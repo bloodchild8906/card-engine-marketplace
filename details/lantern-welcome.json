@@ -1,0 +1,17 @@
+{
+  "format": "cengine-item-details-v1",
+  "about": "Lantern Welcome changes how the welcome screen of your Studio looks. Your recent projects and the buttons stay, and your projects do not change.\n\n## What you get\n- A warm evening picture, colours and greeting\n- Your projects on the left and the picture on the right\n- Prompt of the day: a small idea to design a card for\n- Quick links to a new project, the tutorial and the Marketplace\n\nOnly you see this look. Turn it off or remove it on the Installed tab of the Marketplace.",
+  "changes": [
+    {
+      "version": "1.0.0",
+      "text": "First version."
+    }
+  ],
+  "links": [],
+  "screenshots": [
+    {
+      "file": "details/lantern-welcome/1.png",
+      "caption": "The welcome screen with Lantern Welcome"
+    }
+  ]
+}

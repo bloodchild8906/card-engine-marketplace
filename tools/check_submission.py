@@ -60,6 +60,11 @@ def check(root, base=None):
         if "preview" in row:
             require(re.fullmatch(r"previews/[a-z0-9._-]+\.(png|jpe?g|webp)",row["preview"]), f"{key} invalid preview path")
             local(root,row["preview"],512*1024)
+        page = root / f"details/{key}.json"
+        if page.exists():
+            for shot in json.loads(page.read_bytes()).get("screenshots", []):
+                require(re.fullmatch(rf"details/{key}/[a-z0-9._-]+\.(png|jpe?g|webp)", shot["file"]), f"{key} invalid screenshot path")
+                local(root, shot["file"], 1024**2)
         with zipfile.ZipFile(path) as z:
             require(sum(i.file_size for i in z.infolist()) <= mib*1024**2, f"{key} oversized archive")
             require(len(set(z.namelist())) == len(z.namelist()), f"{key} duplicate entries")
@@ -71,7 +76,8 @@ def check(root, base=None):
             if kind == "plugin":
                 for field in ("id","version","name","permissions"):
                     require(row[field] == payload[field], f"{key} plugin {field} mismatch")
-                require(set(row["permissions"]) <= PERMISSIONS and payload["script"].strip(), f"{key} check permissions and script")
+                require(set(row["permissions"]) <= PERMISSIONS and (payload.get("script", "").strip() or payload.get("contributes")), f"{key} check permissions and script")
+                require(row.get("adds") or not (payload.get("contributes") or payload.get("details")), f"{key} index again: older Studio versions need the adds field to leave it out")
             elif kind == "theme":
                 require(payload["name"] == row["name"] and payload.get("login") and payload.get("splash") and row.get("preview"), f"{key} include login, splash and preview")
             else:
