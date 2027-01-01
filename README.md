@@ -56,3 +56,7 @@ Try [Clockwork Cup or Sky Orchard](docs/playtests.md) for a two-player draft, [R
 - [Design a playtest](docs/tools.md#design-a-playtest) with Seat Crossover, Match Sample Size and Draw Diversity.
 - [Compare designs](docs/tools.md#compare-designs) with Dominance Review, Deck Distance and Keyword Miner.
 - [Plan physical stock](docs/tools.md#plan-physical-stock) with Shared Collection and Sleeve Budget.
+
+## Artwork attribution
+
+The package artwork incorporates Lucide icon glyphs. See [third-party artwork licences](THIRD-PARTY-ARTWORK-LICENSES.txt).
