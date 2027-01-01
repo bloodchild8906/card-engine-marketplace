@@ -1,0 +1,24 @@
+{
+  "format": "cengine-item-details-v1",
+  "about": "Compare the likelihood of seeing different card types in a hand.\n\nFor a chosen random hand size, calculate the chances of drawing zero, one or at least two cards of each type. The model samples without replacement, uses valid counts and excludes mulligans.\n\nWhat it includes:\n• Zero / one / multiple outcomes\n• Type-by-type comparisons\n• Random hand assumptions\n\nGetting started:\nRun from Marketplace → Installed in an open project. Save changes, then refresh the report. The files and reports contain your project data; review what you share.",
+  "screenshots": [
+    {
+      "file": "previews/type-odds-cover.png",
+      "caption": "Package cover artwork"
+    },
+    {
+      "file": "icons/type-odds.png",
+      "caption": "Package icon"
+    }
+  ],
+  "links": [
+    {
+      "label": "Package source",
+      "url": "https://github.com/bloodchild8906/card-engine-marketplace/blob/main/plugins/type-odds.cengine-plugin"
+    },
+    {
+      "label": "Project tools handbook",
+      "url": "https://github.com/bloodchild8906/card-engine-marketplace/blob/main/docs/tools.md"
+    }
+  ]
+}

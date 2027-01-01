@@ -1,0 +1,20 @@
+{
+  "format": "cengine-item-details-v1",
+  "about": "Build a market-themed prototype around costs and points.\n\nBegin with a shared deck of market goods and an existing card layout. Review the cost and point values, then author your own board and game rules before testing.\n\nWhat it includes:\n• Market goods records\n• Cost and points\n• One layout and shared deck\n\nGetting started:\nInstall through Marketplace, then choose the template from New Project. Give your project a unique name and folder; your new copy remains separate from the installed template.",
+  "screenshots": [
+    {
+      "file": "previews/harvest-market-cover.png",
+      "caption": "Package cover artwork"
+    },
+    {
+      "file": "icons/harvest-market.png",
+      "caption": "Package icon"
+    }
+  ],
+  "links": [
+    {
+      "label": "Package source",
+      "url": "https://github.com/bloodchild8906/card-engine-marketplace/blob/main/templates/harvest-market.cengine-project"
+    }
+  ]
+}

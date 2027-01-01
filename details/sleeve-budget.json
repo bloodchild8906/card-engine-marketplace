@@ -1,0 +1,24 @@
+{
+  "format": "cengine-item-details-v1",
+  "about": "Budget sleeves and spare stock across different card sizes.\n\nThe tool totals copies by canvas dimensions, applies a chosen spare percentage and presents pack-size quantities. Check the actual physical card dimensions and trim before ordering; pixels alone do not establish sleeve fit.\n\nWhat it includes:\n• Canvas-size grouping\n• Spare-stock percentage\n• Pack-size estimates\n\nGetting started:\nRun from Marketplace → Installed in an open project. Save changes, then refresh the report. The files and reports contain your project data; review what you share.",
+  "screenshots": [
+    {
+      "file": "previews/sleeve-budget-cover.png",
+      "caption": "Package cover artwork"
+    },
+    {
+      "file": "icons/sleeve-budget.png",
+      "caption": "Package icon"
+    }
+  ],
+  "links": [
+    {
+      "label": "Package source",
+      "url": "https://github.com/bloodchild8906/card-engine-marketplace/blob/main/plugins/sleeve-budget.cengine-plugin"
+    },
+    {
+      "label": "Project tools handbook",
+      "url": "https://github.com/bloodchild8906/card-engine-marketplace/blob/main/docs/tools.md"
+    }
+  ]
+}

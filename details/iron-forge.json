@@ -1,0 +1,28 @@
+{
+  "format": "cengine-item-details-v1",
+  "about": "A dark interface with larger text and generous control spacing.\n\nDark workspace with system headings, size 18 text and a comfortable ribbon. Includes project login layout, splash screen and embedded artwork. The published theme gallery illustrates the protected-project login, startup splash and sample in-project Home screen. Welcome retains its built-in appearance, and Studio controls sign-in fields.\n\nWhat it includes:\n• Dark workspace\n• System headings\n• 18 · comfortable ribbon\n• Project login layout, splash and artwork\n\nGetting started:\nInstall from Welcome to make the theme available across projects, or from an open project to keep it local. Select the theme in settings, save, and reopen to see the splash. A theme does not enable authentication.",
+  "screenshots": [
+    {
+      "file": "previews/iron-forge-cover.png",
+      "caption": "Package cover artwork"
+    },
+    {
+      "file": "icons/iron-forge.png",
+      "caption": "Package icon"
+    },
+    {
+      "file": "previews/iron-forge-screens.jpg",
+      "caption": "Actual Studio theme preview"
+    }
+  ],
+  "links": [
+    {
+      "label": "Package source",
+      "url": "https://github.com/bloodchild8906/card-engine-marketplace/blob/main/themes/iron-forge.cengine-theme"
+    },
+    {
+      "label": "View the complete theme gallery",
+      "url": "https://github.com/bloodchild8906/card-engine-marketplace/blob/main/docs/themes.md#iron-forge"
+    }
+  ]
+}

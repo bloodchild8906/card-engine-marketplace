@@ -1,0 +1,24 @@
+{
+  "format": "cengine-item-details-v1",
+  "about": "Find incomplete card records before sharing or printing.\n\nMissing card types, blank required fields, nonnumeric Number values and invalid deck IDs/counts are reported. Zero is a valid value. Review the filtered rows and correct the source records; the audit does not assess card rules or rendered text fit.\n\nWhat it includes:\n• Required field checks\n• Deck reference and count checks\n• Filtered CSV report\n\nGetting started:\nRun from Marketplace → Installed in an open project. Save changes, then refresh the report. The files and reports contain your project data; review what you share.",
+  "screenshots": [
+    {
+      "file": "previews/card-audit-cover.png",
+      "caption": "Package cover artwork"
+    },
+    {
+      "file": "icons/card-audit.png",
+      "caption": "Package icon"
+    }
+  ],
+  "links": [
+    {
+      "label": "Package source",
+      "url": "https://github.com/bloodchild8906/card-engine-marketplace/blob/main/plugins/card-audit.cengine-plugin"
+    },
+    {
+      "label": "Project tools handbook",
+      "url": "https://github.com/bloodchild8906/card-engine-marketplace/blob/main/docs/tools.md"
+    }
+  ]
+}

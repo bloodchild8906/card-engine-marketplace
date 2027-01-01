@@ -1,0 +1,20 @@
+{
+  "format": "cengine-item-details-v1",
+  "about": "Build quick reactions around a single shared pile.\n\nPlayers turn cards onto one pile; either may call at any time, and a wrong call costs a card. Review how this bundled example models shared state and off-turn actions before extending it.\n\nWhat it includes:\n• Two players\n• Common card pile\n• Call and penalty rules\n\nGetting started:\nInstall through Marketplace, then choose the template from New Project. Give your project a unique name and folder; your new copy remains separate from the installed template.",
+  "screenshots": [
+    {
+      "file": "previews/snap-cover.png",
+      "caption": "Package cover artwork"
+    },
+    {
+      "file": "icons/snap.png",
+      "caption": "Package icon"
+    }
+  ],
+  "links": [
+    {
+      "label": "Package source",
+      "url": "https://github.com/bloodchild8906/card-engine-marketplace/blob/main/templates/snap.cengine-project"
+    }
+  ]
+}

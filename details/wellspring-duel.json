@@ -1,0 +1,20 @@
+{
+  "format": "cengine-item-details-v1",
+  "about": "Cast creatures and spells using wellsprings.\n\nTap wellsprings to cast cards, respond on the stack and fight through turns. The bundled project gives designers a reference for resource costs, response timing and combat.\n\nWhat it includes:\n• Two players\n• Resources and spell casting\n• Stack and combat\n\nGetting started:\nInstall through Marketplace, then choose the template from New Project. Give your project a unique name and folder; your new copy remains separate from the installed template.",
+  "screenshots": [
+    {
+      "file": "previews/wellspring-duel-cover.png",
+      "caption": "Package cover artwork"
+    },
+    {
+      "file": "icons/wellspring-duel.png",
+      "caption": "Package icon"
+    }
+  ],
+  "links": [
+    {
+      "label": "Package source",
+      "url": "https://github.com/bloodchild8906/card-engine-marketplace/blob/main/templates/wellspring-duel.cengine-project"
+    }
+  ]
+}

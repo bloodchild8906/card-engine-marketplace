@@ -13,6 +13,17 @@ for item in catalog['items']:
     assert file.stat().st_size==item['size']
     assert hashlib.sha256(file.read_bytes()).hexdigest()==item['sha256']
     if 'preview' in item: assert Path(item['preview']).exists()
+    details=Path('details',key+'.json')
+    assert details.is_file(), f'{key} missing Studio detail page'
+    product=json.loads(details.read_bytes())
+    assert product['format']=='cengine-item-details-v1' and product['about'].strip()
+    assert Path('details',key+'.md').is_file()
+    assert item['preview']==f'previews/{key}-cover.png'
+    assert {item['preview'],f'icons/{key}.png'} <= {shot['file'] for shot in product['screenshots']}
+    for shot in product['screenshots']:
+        image=Path(shot['file'])
+        assert image.is_file() and 0<image.stat().st_size<=1024*1024
+    assert Path(item['preview']).stat().st_size<=512*1024
     with zipfile.ZipFile(file) as z:
         raw=z.read('manifest.json')
         assert hashlib.sha256(raw).hexdigest()==z.read('manifest.sha256').decode().strip()

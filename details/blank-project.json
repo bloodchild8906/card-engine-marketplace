@@ -1,0 +1,20 @@
+{
+  "format": "cengine-item-details-v1",
+  "about": "Begin with a clean project, without inherited rules.\n\nUse this starter when you want to establish your own architecture from the ground up: create card types and layouts, add board zones, then define the first rules. The empty project is also bundled with Studio.\n\nWhat it includes:\n• Empty card library\n• Empty board library\n• Empty rules library\n\nGetting started:\nInstall through Marketplace, then choose the template from New Project. Give your project a unique name and folder; your new copy remains separate from the installed template.",
+  "screenshots": [
+    {
+      "file": "previews/blank-project-cover.png",
+      "caption": "Package cover artwork"
+    },
+    {
+      "file": "icons/blank-project.png",
+      "caption": "Package icon"
+    }
+  ],
+  "links": [
+    {
+      "label": "Package source",
+      "url": "https://github.com/bloodchild8906/card-engine-marketplace/blob/main/templates/blank-project.cengine-project"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "format": "cengine-item-details-v1",
+  "about": "Find similarly typed cards whose numeric stats may dominate others.\n\nFlags one same-type alternative with equal or lower cost, no lower numeric stat and at least one strict improvement. Only complete numeric records qualify; consider abilities and cases where high values are harmful before changing the game.\n\nWhat it includes:\n• Same-type comparison\n• Numeric stat and cost checks\n• Candidate review rather than automatic changes\n\nGetting started:\nRun from Marketplace → Installed in an open project. Save changes, then refresh the report. The files and reports contain your project data; review what you share.",
+  "screenshots": [
+    {
+      "file": "previews/dominance-review-cover.png",
+      "caption": "Package cover artwork"
+    },
+    {
+      "file": "icons/dominance-review.png",
+      "caption": "Package icon"
+    }
+  ],
+  "links": [
+    {
+      "label": "Package source",
+      "url": "https://github.com/bloodchild8906/card-engine-marketplace/blob/main/plugins/dominance-review.cengine-plugin"
+    },
+    {
+      "label": "Project tools handbook",
+      "url": "https://github.com/bloodchild8906/card-engine-marketplace/blob/main/docs/tools.md"
+    }
+  ]
+}

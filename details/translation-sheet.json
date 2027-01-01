@@ -1,0 +1,24 @@
+{
+  "format": "cengine-item-details-v1",
+  "about": "Prepare text fields for translation with stable card IDs.\n\nExports nonempty, nonnumeric string values with their card IDs, field names and a blank translation column. Review category and internal strings before handing the file to a translator; this tool does not import translated text.\n\nWhat it includes:\n• Source and translation columns\n• Stable card references\n• Filterable CSV\n\nGetting started:\nRun from Marketplace → Installed in an open project. Save changes, then refresh the report. The files and reports contain your project data; review what you share.",
+  "screenshots": [
+    {
+      "file": "previews/translation-sheet-cover.png",
+      "caption": "Package cover artwork"
+    },
+    {
+      "file": "icons/translation-sheet.png",
+      "caption": "Package icon"
+    }
+  ],
+  "links": [
+    {
+      "label": "Package source",
+      "url": "https://github.com/bloodchild8906/card-engine-marketplace/blob/main/plugins/translation-sheet.cengine-plugin"
+    },
+    {
+      "label": "Project tools handbook",
+      "url": "https://github.com/bloodchild8906/card-engine-marketplace/blob/main/docs/tools.md"
+    }
+  ]
+}

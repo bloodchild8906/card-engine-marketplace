@@ -1,0 +1,59 @@
+# Marketplace package catalogue
+
+All artwork, listing summaries and detail pages are maintained here, and Studio consumes the same metadata.
+
+- [Beacon Fleet](details/beacon-fleet.md) — template · Choose a fleet, budget fuel and compare Hull.
+- [Blank project](details/blank-project.md) — template · Begin with a clean project, without inherited rules.
+- [Bramble Feast](details/bramble-feast.md) — template · Assemble fruit and spice pairs under a budget.
+- [Card Audit](details/card-audit.md) — plugin · Find incomplete card records before sharing or printing.
+- [Change Log](details/change-log.md) — plugin · See which card data changed during an editing session.
+- [Clockwork Cup](details/clockwork-cup.md) — template · Build motor and frame pairs within a credit limit.
+- [Copper Table](details/copper-table.md) — theme · A warm copper-accented dark workspace with a traditional typography style.
+- [Copy Limits](details/copy-limits.md) — plugin · Inspect copy counts against a chosen deck limit.
+- [Cost Curve](details/cost-curve.md) — plugin · Compare the distribution of card costs across decks.
+- [Deck Distance](details/deck-distance.md) — plugin · Measure how similar two deck lists actually are.
+- [Deck Overlap](details/deck-overlap.md) — plugin · Identify the cards shared across multiple decks.
+- [Deck Report](details/deck-report.md) — plugin · Summarize each deck by card type and copy count.
+- [Deep Orbit](details/deep-orbit.md) — theme · A space-inspired dark workspace with tightly arranged controls and monospaced headings.
+- [Dominance Review](details/dominance-review.md) — plugin · Find similarly typed cards whose numeric stats may dominate others.
+- [Draft Paper](details/draft-paper.md) — theme · A light editorial workspace for creators who prefer a paper-like reading experience.
+- [Draw Diversity](details/draw-diversity.md) — plugin · Estimate how much of a deck is seen after a set of draws.
+- [Draw Odds](details/draw-odds.md) — plugin · Estimate your chance of drawing a specific card.
+- [Ember Code](details/ember-code.md) — theme · A dark code-oriented presentation with compact controls and monospaced headings.
+- [Hand Tester](details/hand-tester.md) — plugin · Deal fresh random samples without altering your deck.
+- [Harbor Ink](details/harbor-ink.md) — theme · The Studio-bundled Harbor Ink workspace with a dark teal look and serif headings.
+- [Harvest Market](details/harvest-market.md) — template · Build a market-themed prototype around costs and points.
+- [Ink Exchange](details/ink-exchange.md) — template · Combine prints and dyes to compete on Prestige.
+- [Iron Forge](details/iron-forge.md) — theme · A dark interface with larger text and generous control spacing.
+- [Jade Mist](details/jade-mist.md) — theme · A light workspace with moderate text size and comfortable ribbon spacing.
+- [Keyword Miner](details/keyword-miner.md) — plugin · Find repeated clauses worth reviewing as shared keywords.
+- [Lantern Watch](details/lantern-watch.md) — template · Match the Light of spirits with a limited supply of oil.
+- [Match Sample Size](details/match-sample-size.md) — plugin · Estimate a meaningful sample size per deck pairing.
+- [Midnight Plum](details/midnight-plum.md) — theme · A dark serif-themed workspace with moderate text scale and roomier controls.
+- [Name Collisions](details/name-collisions.md) — plugin · Catch conflicting card names before a set grows.
+- [Night Courier](details/night-courier.md) — template · Pair deliveries with routes to maximize Reward.
+- [Orchid Night](details/orchid-night.md) — theme · A dark serif workspace with readable type and comfortable ribbon density.
+- [Pine Trail](details/pine-trail.md) — theme · A dark workspace with humanist headings and a comfortably spaced ribbon.
+- [Polar Day](details/polar-day.md) — theme · A light workspace paired with compact controls and smaller system type.
+- [Print List](details/print-list.md) — plugin · Plan quantities and identify unused cards.
+- [Reef Rescue](details/reef-rescue.md) — template · Restore reefs together within an energy budget.
+- [Rose Quartz](details/rose-quartz.md) — theme · A light interface with humanist headings and generous control spacing.
+- [Sample project](details/sample-project.md) — template · Explore a working example of connected project components.
+- [Seat Crossover](details/seat-crossover.md) — plugin · Separate deck strength from first-player and tester effects.
+- [Shared Collection](details/shared-collection.md) — plugin · Work out how many copies a shared collection needs.
+- [Shared tabletop](details/shared-tabletop.md) — template · Prototype a common table without preset resource assumptions.
+- [Signal Black](details/signal-black.md) — theme · A dark presentation using large system headings and comfortable ribbon controls.
+- [Sky Orchard](details/sky-orchard.md) — template · Pair seeds and clouds to maximize Yield.
+- [Sleeve Budget](details/sleeve-budget.md) — plugin · Budget sleeves and spare stock across different card sizes.
+- [Snap](details/snap.md) — template · Build quick reactions around a single shared pile.
+- [Solar Sand](details/solar-sand.md) — theme · A light presentation with humanist typography and comfortable control spacing.
+- [Solitaire](details/solitaire.md) — template · Explore a Klondike patience reference project.
+- [Stat Efficiency](details/stat-efficiency.md) — plugin · Compare each numeric stat relative to its cost.
+- [Summit Relay](details/summit-relay.md) — template · Choose trails and climbs in a race for Distance.
+- [Tidal Glass](details/tidal-glass.md) — theme · A dark presentation combining humanist headings and a comfortably spaced ribbon.
+- [Trading card game](details/trading-card-game.md) — template · Start a custom card game from a playmat and turn scaffold.
+- [Translation Sheet](details/translation-sheet.md) — plugin · Prepare text fields for translation with stable card IDs.
+- [Triad Duel](details/triad-duel.md) — template · Capture neighbours on a compact three-by-three board.
+- [Type Odds](details/type-odds.md) — plugin · Compare the likelihood of seeing different card types in a hand.
+- [Violet Ledger](details/violet-ledger.md) — theme · A light, compact workbench with monospaced headings for a structured editorial look.
+- [Wellspring Duel](details/wellspring-duel.md) — template · Cast creatures and spells using wellsprings.

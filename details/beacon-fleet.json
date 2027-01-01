@@ -1,0 +1,24 @@
+{
+  "format": "cengine-item-details-v1",
+  "about": "Choose a fleet, budget fuel and compare Hull.\n\nThis starter contains eight original card records, two layouts and two 12-card decks. The layouts display Cost and Hull. It is designed for a manual tabletop exercise; author boards, automation and victory rules yourself if you want executable play.\n\nWhat it includes:\n• Scout and Frigate decks\n• Cost and Hull values\n• 8 card records · 2 layouts · 2 × 12 cards\n\nManual tabletop exercise:\nGive each player one fleet and six fuel. Draw four cards, buy ships from the hand and compare total Hull. Swap fleets and repeat to look for initial-hand bias.\n\nGetting started:\nInstall the template, then use New Project to create a separate copy. The tabletop exercise is supplied in the repository and is not automatically implemented as game logic.",
+  "screenshots": [
+    {
+      "file": "previews/beacon-fleet-cover.png",
+      "caption": "Package cover artwork"
+    },
+    {
+      "file": "icons/beacon-fleet.png",
+      "caption": "Package icon"
+    }
+  ],
+  "links": [
+    {
+      "label": "Package source",
+      "url": "https://github.com/bloodchild8906/card-engine-marketplace/blob/main/templates/beacon-fleet.cengine-project"
+    },
+    {
+      "label": "Read the tabletop exercise",
+      "url": "https://github.com/bloodchild8906/card-engine-marketplace/blob/main/docs/playtests.md#beacon-fleet"
+    }
+  ]
+}

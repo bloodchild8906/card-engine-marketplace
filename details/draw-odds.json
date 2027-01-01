@@ -1,0 +1,24 @@
+{
+  "format": "cengine-item-details-v1",
+  "about": "Estimate your chance of drawing a specific card.\n\nCalculate the chance of at least one copy in a random hand without replacement. Duplicate deck entries are grouped by card ID. Mulligans, searches and special setup rules are outside this model; oversize hands may be unavailable.\n\nWhat it includes:\n• Chance of at least one copy\n• Random hand model\n• Copy-count comparison\n\nGetting started:\nRun from Marketplace → Installed in an open project. Save changes, then refresh the report. The files and reports contain your project data; review what you share.",
+  "screenshots": [
+    {
+      "file": "previews/draw-odds-cover.png",
+      "caption": "Package cover artwork"
+    },
+    {
+      "file": "icons/draw-odds.png",
+      "caption": "Package icon"
+    }
+  ],
+  "links": [
+    {
+      "label": "Package source",
+      "url": "https://github.com/bloodchild8906/card-engine-marketplace/blob/main/plugins/draw-odds.cengine-plugin"
+    },
+    {
+      "label": "Project tools handbook",
+      "url": "https://github.com/bloodchild8906/card-engine-marketplace/blob/main/docs/tools.md"
+    }
+  ]
+}

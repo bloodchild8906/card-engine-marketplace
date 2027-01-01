@@ -1,0 +1,24 @@
+{
+  "format": "cengine-item-details-v1",
+  "about": "Match the Light of spirits with a limited supply of oil.\n\nThis starter contains eight original card records, two layouts and two 12-card decks. The layouts display Cost and Light. It is designed for a manual tabletop exercise; author boards, automation and victory rules yourself if you want executable play.\n\nWhat it includes:\n• Lamp and Spirit decks\n• Cost and Light values\n• 8 card records · 2 layouts · 2 × 12 cards\n\nManual tabletop exercise:\nDraw three lamps and reveal a spirit. Spend up to five oil to match or exceed its Light. Discard and refill after each encounter; count wins over four encounters.\n\nGetting started:\nInstall the template, then use New Project to create a separate copy. The tabletop exercise is supplied in the repository and is not automatically implemented as game logic.",
+  "screenshots": [
+    {
+      "file": "previews/lantern-watch-cover.png",
+      "caption": "Package cover artwork"
+    },
+    {
+      "file": "icons/lantern-watch.png",
+      "caption": "Package icon"
+    }
+  ],
+  "links": [
+    {
+      "label": "Package source",
+      "url": "https://github.com/bloodchild8906/card-engine-marketplace/blob/main/templates/lantern-watch.cengine-project"
+    },
+    {
+      "label": "Read the tabletop exercise",
+      "url": "https://github.com/bloodchild8906/card-engine-marketplace/blob/main/docs/playtests.md#lantern-watch"
+    }
+  ]
+}

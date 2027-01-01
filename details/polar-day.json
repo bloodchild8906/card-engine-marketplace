@@ -1,0 +1,28 @@
+{
+  "format": "cengine-item-details-v1",
+  "about": "A light workspace paired with compact controls and smaller system type.\n\nLight workspace with system headings, size 14 text and a compact ribbon. Includes project login layout, splash screen and embedded artwork. The published theme gallery illustrates the protected-project login, startup splash and sample in-project Home screen. Welcome retains its built-in appearance, and Studio controls sign-in fields.\n\nWhat it includes:\n• Light workspace\n• System headings\n• 14 · compact ribbon\n• Project login layout, splash and artwork\n\nGetting started:\nInstall from Welcome to make the theme available across projects, or from an open project to keep it local. Select the theme in settings, save, and reopen to see the splash. A theme does not enable authentication.",
+  "screenshots": [
+    {
+      "file": "previews/polar-day-cover.png",
+      "caption": "Package cover artwork"
+    },
+    {
+      "file": "icons/polar-day.png",
+      "caption": "Package icon"
+    },
+    {
+      "file": "previews/polar-day-screens.jpg",
+      "caption": "Actual Studio theme preview"
+    }
+  ],
+  "links": [
+    {
+      "label": "Package source",
+      "url": "https://github.com/bloodchild8906/card-engine-marketplace/blob/main/themes/polar-day.cengine-theme"
+    },
+    {
+      "label": "View the complete theme gallery",
+      "url": "https://github.com/bloodchild8906/card-engine-marketplace/blob/main/docs/themes.md#polar-day"
+    }
+  ]
+}

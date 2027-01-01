@@ -1,0 +1,24 @@
+{
+  "format": "cengine-item-details-v1",
+  "about": "Work out how many copies a shared collection needs.\n\nEstimate the minimum inventory for any selection of up to N distinct decks at the same time. For each card, sum the N highest deck requirements. The model assumes cards can be redistributed between sessions.\n\nWhat it includes:\n• Concurrent-deck capacity\n• Minimum copies by card\n• Shared-stock planning\n\nGetting started:\nRun from Marketplace → Installed in an open project. Save changes, then refresh the report. The files and reports contain your project data; review what you share.",
+  "screenshots": [
+    {
+      "file": "previews/shared-collection-cover.png",
+      "caption": "Package cover artwork"
+    },
+    {
+      "file": "icons/shared-collection.png",
+      "caption": "Package icon"
+    }
+  ],
+  "links": [
+    {
+      "label": "Package source",
+      "url": "https://github.com/bloodchild8906/card-engine-marketplace/blob/main/plugins/shared-collection.cengine-plugin"
+    },
+    {
+      "label": "Project tools handbook",
+      "url": "https://github.com/bloodchild8906/card-engine-marketplace/blob/main/docs/tools.md"
+    }
+  ]
+}

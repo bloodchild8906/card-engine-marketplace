@@ -109,3 +109,7 @@ Open [New pull request](https://github.com/bloodchild8906/card-engine-marketplac
 ## 5. Confirm publication
 
 After merge, refresh Marketplace in Studio. Check the listed version, installation, launch or application, and removal using a test profile. A stale listing can take several minutes to refresh. If the item is absent, confirm the default branch contains both the catalog entry and the exact file path. For checksum errors, reindex the intended package and submit a correction through review.
+
+## Product artwork and detail pages
+
+Publish a distinct cover PNG under `previews/<id>-cover.png` (up to 512 KiB), linked as `preview` in the catalogue. Include an icon under `icons/<id>.png`. Keep screenshots separate from cover artwork. A native `details/<id>.json` uses format `cengine-item-details-v1` with an about text, labelled screenshot paths, optional version changes and HTTPS links. Studio loads this file when the customer opens Details. Add a Markdown product page under `details/<id>.md` and link it from the catalogue index.

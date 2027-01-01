@@ -1,0 +1,24 @@
+{
+  "format": "cengine-item-details-v1",
+  "about": "Compare each numeric stat relative to its cost.\n\nRanking is performed separately within each card type and stat; only positive costs qualify. A value of six at cost four scores 1.5 per cost. Abilities, penalties and synergies still need playtesting.\n\nWhat it includes:\n• Stat-per-cost ranking\n• Same-type comparison\n• Positive-cost entries\n\nGetting started:\nRun from Marketplace → Installed in an open project. Save changes, then refresh the report. The files and reports contain your project data; review what you share.",
+  "screenshots": [
+    {
+      "file": "previews/stat-efficiency-cover.png",
+      "caption": "Package cover artwork"
+    },
+    {
+      "file": "icons/stat-efficiency.png",
+      "caption": "Package icon"
+    }
+  ],
+  "links": [
+    {
+      "label": "Package source",
+      "url": "https://github.com/bloodchild8906/card-engine-marketplace/blob/main/plugins/stat-efficiency.cengine-plugin"
+    },
+    {
+      "label": "Project tools handbook",
+      "url": "https://github.com/bloodchild8906/card-engine-marketplace/blob/main/docs/tools.md"
+    }
+  ]
+}

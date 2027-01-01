@@ -1,0 +1,20 @@
+{
+  "format": "cengine-item-details-v1",
+  "about": "Prototype a common table without preset resource assumptions.\n\nStart from a shared card pile rather than a conventional mana-and-life system. Add your own interactions, player resources and win conditions as the design develops. Also bundled with Studio.\n\nWhat it includes:\n• Shared pile\n• No assumed life system\n• No assumed mana system\n\nGetting started:\nInstall through Marketplace, then choose the template from New Project. Give your project a unique name and folder; your new copy remains separate from the installed template.",
+  "screenshots": [
+    {
+      "file": "previews/shared-tabletop-cover.png",
+      "caption": "Package cover artwork"
+    },
+    {
+      "file": "icons/shared-tabletop.png",
+      "caption": "Package icon"
+    }
+  ],
+  "links": [
+    {
+      "label": "Package source",
+      "url": "https://github.com/bloodchild8906/card-engine-marketplace/blob/main/templates/shared-tabletop.cengine-project"
+    }
+  ]
+}

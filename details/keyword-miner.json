@@ -1,0 +1,24 @@
+{
+  "format": "cengine-item-details-v1",
+  "about": "Find repeated clauses worth reviewing as shared keywords.\n\nSearch repeated word sequences in string fields other than the card name. A phrase appearing multiple times on one card counts once. Review the listed card IDs and non-rules fields before adopting a keyword.\n\nWhat it includes:\n• Repeated phrase detection\n• Adjustable word sequence\n• Distinct-card references\n\nGetting started:\nRun from Marketplace → Installed in an open project. Save changes, then refresh the report. The files and reports contain your project data; review what you share.",
+  "screenshots": [
+    {
+      "file": "previews/keyword-miner-cover.png",
+      "caption": "Package cover artwork"
+    },
+    {
+      "file": "icons/keyword-miner.png",
+      "caption": "Package icon"
+    }
+  ],
+  "links": [
+    {
+      "label": "Package source",
+      "url": "https://github.com/bloodchild8906/card-engine-marketplace/blob/main/plugins/keyword-miner.cengine-plugin"
+    },
+    {
+      "label": "Project tools handbook",
+      "url": "https://github.com/bloodchild8906/card-engine-marketplace/blob/main/docs/tools.md"
+    }
+  ]
+}

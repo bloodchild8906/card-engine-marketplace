@@ -1,0 +1,24 @@
+{
+  "format": "cengine-item-details-v1",
+  "about": "Build motor and frame pairs within a credit limit.\n\nThis starter contains eight original card records, two layouts and two 12-card decks. The layouts display Cost and Speed. It is designed for a manual tabletop exercise; author boards, automation and victory rules yourself if you want executable play.\n\nWhat it includes:\n• Motor and Frame decks\n• Cost and Speed values\n• 8 card records · 2 layouts · 2 × 12 cards\n\nManual tabletop exercise:\nDeal each racer three motors and frames; build one pair for at most seven credits. Compare Speed, discard the pair and race again with remaining parts.\n\nGetting started:\nInstall the template, then use New Project to create a separate copy. The tabletop exercise is supplied in the repository and is not automatically implemented as game logic.",
+  "screenshots": [
+    {
+      "file": "previews/clockwork-cup-cover.png",
+      "caption": "Package cover artwork"
+    },
+    {
+      "file": "icons/clockwork-cup.png",
+      "caption": "Package icon"
+    }
+  ],
+  "links": [
+    {
+      "label": "Package source",
+      "url": "https://github.com/bloodchild8906/card-engine-marketplace/blob/main/templates/clockwork-cup.cengine-project"
+    },
+    {
+      "label": "Read the tabletop exercise",
+      "url": "https://github.com/bloodchild8906/card-engine-marketplace/blob/main/docs/playtests.md#clockwork-cup"
+    }
+  ]
+}

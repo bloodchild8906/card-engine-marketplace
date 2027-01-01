@@ -1,0 +1,20 @@
+{
+  "format": "cengine-item-details-v1",
+  "about": "Start a custom card game from a playmat and turn scaffold.\n\nUse the standard turn and resource example as a foundation. Adapt zones, cards and phases to your own design rather than treating the starter as a finished game. Also bundled with Studio.\n\nWhat it includes:\n• Playmat\n• Standard turn example\n• Resource example\n\nGetting started:\nInstall through Marketplace, then choose the template from New Project. Give your project a unique name and folder; your new copy remains separate from the installed template.",
+  "screenshots": [
+    {
+      "file": "previews/trading-card-game-cover.png",
+      "caption": "Package cover artwork"
+    },
+    {
+      "file": "icons/trading-card-game.png",
+      "caption": "Package icon"
+    }
+  ],
+  "links": [
+    {
+      "label": "Package source",
+      "url": "https://github.com/bloodchild8906/card-engine-marketplace/blob/main/templates/trading-card-game.cengine-project"
+    }
+  ]
+}

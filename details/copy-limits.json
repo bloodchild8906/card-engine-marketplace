@@ -1,0 +1,24 @@
+{
+  "format": "cengine-item-details-v1",
+  "about": "Inspect copy counts against a chosen deck limit.\n\nSet a maximum from one to thirty. Repeated entries with the same card ID are counted together inside each deck; the report identifies the excess copies. Run Card Audit first to catch invalid counts.\n\nWhat it includes:\n• Adjustable copy limit\n• Total count by card ID\n• Excess-copy report\n\nGetting started:\nRun from Marketplace → Installed in an open project. Save changes, then refresh the report. The files and reports contain your project data; review what you share.",
+  "screenshots": [
+    {
+      "file": "previews/copy-limits-cover.png",
+      "caption": "Package cover artwork"
+    },
+    {
+      "file": "icons/copy-limits.png",
+      "caption": "Package icon"
+    }
+  ],
+  "links": [
+    {
+      "label": "Package source",
+      "url": "https://github.com/bloodchild8906/card-engine-marketplace/blob/main/plugins/copy-limits.cengine-plugin"
+    },
+    {
+      "label": "Project tools handbook",
+      "url": "https://github.com/bloodchild8906/card-engine-marketplace/blob/main/docs/tools.md"
+    }
+  ]
+}

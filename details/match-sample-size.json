@@ -1,0 +1,24 @@
+{
+  "format": "cengine-item-details-v1",
+  "about": "Estimate a meaningful sample size per deck pairing.\n\nChoose a margin of error in percentage points. The report uses a normal approximation near a 50% win rate at approximately 95% confidence for independent binary outcomes, then balances starts. Repeated testers, draws and multiple comparisons need different analysis.\n\nWhat it includes:\n• Games-per-pair estimate\n• Starting-seat allocation\n• Approximate confidence assumptions\n\nGetting started:\nRun from Marketplace → Installed in an open project. Save changes, then refresh the report. The files and reports contain your project data; review what you share.",
+  "screenshots": [
+    {
+      "file": "previews/match-sample-size-cover.png",
+      "caption": "Package cover artwork"
+    },
+    {
+      "file": "icons/match-sample-size.png",
+      "caption": "Package icon"
+    }
+  ],
+  "links": [
+    {
+      "label": "Package source",
+      "url": "https://github.com/bloodchild8906/card-engine-marketplace/blob/main/plugins/match-sample-size.cengine-plugin"
+    },
+    {
+      "label": "Project tools handbook",
+      "url": "https://github.com/bloodchild8906/card-engine-marketplace/blob/main/docs/tools.md"
+    }
+  ]
+}

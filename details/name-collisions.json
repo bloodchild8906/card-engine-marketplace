@@ -1,0 +1,24 @@
+{
+  "format": "cengine-item-details-v1",
+  "about": "Catch conflicting card names before a set grows.\n\nThe report folds case, normalizes Unicode and collapses whitespace to identify repeated names. Compare stable card IDs to decide whether the apparent duplicates are intentional printings.\n\nWhat it includes:\n• Case-insensitive comparison\n• Unicode and whitespace normalization\n• Card identity review\n\nGetting started:\nRun from Marketplace → Installed in an open project. Save changes, then refresh the report. The files and reports contain your project data; review what you share.",
+  "screenshots": [
+    {
+      "file": "previews/name-collisions-cover.png",
+      "caption": "Package cover artwork"
+    },
+    {
+      "file": "icons/name-collisions.png",
+      "caption": "Package icon"
+    }
+  ],
+  "links": [
+    {
+      "label": "Package source",
+      "url": "https://github.com/bloodchild8906/card-engine-marketplace/blob/main/plugins/name-collisions.cengine-plugin"
+    },
+    {
+      "label": "Project tools handbook",
+      "url": "https://github.com/bloodchild8906/card-engine-marketplace/blob/main/docs/tools.md"
+    }
+  ]
+}

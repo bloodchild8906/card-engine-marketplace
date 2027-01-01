@@ -1,0 +1,28 @@
+{
+  "format": "cengine-item-details-v1",
+  "about": "The Studio-bundled Harbor Ink workspace with a dark teal look and serif headings.\n\nThe dark teal theme that comes with Studio, with serif headings and the project files on the right. Adds a login layout, splash screen and artwork. The published theme gallery illustrates the protected-project login, startup splash and sample in-project Home screen. Welcome retains its built-in appearance, and Studio controls sign-in fields.\n\nWhat it includes:\n• Dark teal workspace\n• Serif headings\n• Project files on right\n• Project login layout, splash and artwork\n\nGetting started:\nInstall from Welcome to make the theme available across projects, or from an open project to keep it local. Select the theme in settings, save, and reopen to see the splash. A theme does not enable authentication.",
+  "screenshots": [
+    {
+      "file": "previews/harbor-ink-cover.png",
+      "caption": "Package cover artwork"
+    },
+    {
+      "file": "icons/harbor-ink.png",
+      "caption": "Package icon"
+    },
+    {
+      "file": "previews/harbor-ink-screens.jpg",
+      "caption": "Actual Studio theme preview"
+    }
+  ],
+  "links": [
+    {
+      "label": "Package source",
+      "url": "https://github.com/bloodchild8906/card-engine-marketplace/blob/main/themes/harbor-ink.cengine-theme"
+    },
+    {
+      "label": "View the complete theme gallery",
+      "url": "https://github.com/bloodchild8906/card-engine-marketplace/blob/main/docs/themes.md#harbor-ink"
+    }
+  ]
+}

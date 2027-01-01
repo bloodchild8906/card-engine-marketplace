@@ -1,0 +1,24 @@
+{
+  "format": "cengine-item-details-v1",
+  "about": "Separate deck strength from first-player and tester effects.\n\nCreates four games for every deck pairing: two testers swap both decks and starting positions. Save the CSV and record the winner and notes. Repeat with fresh testers; four games alone cannot establish balance.\n\nWhat it includes:\n• Four-game crossover plan\n• Both starting seats\n• Results and notes worksheet\n\nGetting started:\nRun from Marketplace → Installed in an open project. Save changes, then refresh the report. The files and reports contain your project data; review what you share.",
+  "screenshots": [
+    {
+      "file": "previews/seat-crossover-cover.png",
+      "caption": "Package cover artwork"
+    },
+    {
+      "file": "icons/seat-crossover.png",
+      "caption": "Package icon"
+    }
+  ],
+  "links": [
+    {
+      "label": "Package source",
+      "url": "https://github.com/bloodchild8906/card-engine-marketplace/blob/main/plugins/seat-crossover.cengine-plugin"
+    },
+    {
+      "label": "Project tools handbook",
+      "url": "https://github.com/bloodchild8906/card-engine-marketplace/blob/main/docs/tools.md"
+    }
+  ]
+}

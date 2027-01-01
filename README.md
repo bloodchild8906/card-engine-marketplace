@@ -2,6 +2,10 @@
 
 Themes, project templates and plugins for Card Engine Studio.
 
+## Browse the marketplace
+
+[View all 55 package pages, artwork and descriptions](CATALOGUE.md). Studio reads the same listing, cover image and native detail manifest for each package.
+
 ## Submit and review
 
 [Upload a package](docs/upload.md) / [Contribution checklist](CONTRIBUTING.md) / [Review and release process](docs/review.md)
@@ -19,7 +23,9 @@ In Studio, open the **Marketplace**, choose an item and select **Install**. If t
 | `themes` | Studio colors, fonts and layout (`.cengine-theme`) |
 | `templates` | Starting points for a new project (`.cengine-project`) |
 | `plugins` | Tools that run in their own window (`.cengine-plugin`) |
-| `previews` | Pictures shown in the marketplace |
+| `previews` | Individual package covers and genuine theme screenshots |
+| `icons` | Individual raster package icons |
+| `details` | Native Studio detail JSON and GitHub product pages |
 | `cengine-marketplace.json` | The listing Studio reads, with a checksum for every file |
 
 Studio installs a file only when it matches the checksum in the listing. Plugins have no internet access and ask for permission before they are installed.

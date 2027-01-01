@@ -1,0 +1,24 @@
+{
+  "format": "cengine-item-details-v1",
+  "about": "Deal fresh random samples without altering your deck.\n\nChoose a hand size from one to thirty. Refresh to deal a new hand drawn without replacement from each deck, capped at deck size. Save a notable sample before refreshing; the model excludes mulligans.\n\nWhat it includes:\n• Random starting hands\n• Configurable hand size\n• Refresh and save sample\n\nGetting started:\nRun from Marketplace → Installed in an open project. Save changes, then refresh the report. The files and reports contain your project data; review what you share.",
+  "screenshots": [
+    {
+      "file": "previews/hand-tester-cover.png",
+      "caption": "Package cover artwork"
+    },
+    {
+      "file": "icons/hand-tester.png",
+      "caption": "Package icon"
+    }
+  ],
+  "links": [
+    {
+      "label": "Package source",
+      "url": "https://github.com/bloodchild8906/card-engine-marketplace/blob/main/plugins/hand-tester.cengine-plugin"
+    },
+    {
+      "label": "Project tools handbook",
+      "url": "https://github.com/bloodchild8906/card-engine-marketplace/blob/main/docs/tools.md"
+    }
+  ]
+}

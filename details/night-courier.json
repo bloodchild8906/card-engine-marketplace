@@ -1,0 +1,24 @@
+{
+  "format": "cengine-item-details-v1",
+  "about": "Pair deliveries with routes to maximize Reward.\n\nThis starter contains eight original card records, two layouts and two 12-card decks. The layouts display Cost and Reward. It is designed for a manual tabletop exercise; author boards, automation and victory rules yourself if you want executable play.\n\nWhat it includes:\n• Parcel and Route decks\n• Cost and Reward values\n• 8 card records · 2 layouts · 2 × 12 cards\n\nManual tabletop exercise:\nReveal three cards of each kind and alternate claiming one parcel and one route. Spend up to six time per delivery, refill after each trip and compare Reward after four trips each.\n\nGetting started:\nInstall the template, then use New Project to create a separate copy. The tabletop exercise is supplied in the repository and is not automatically implemented as game logic.",
+  "screenshots": [
+    {
+      "file": "previews/night-courier-cover.png",
+      "caption": "Package cover artwork"
+    },
+    {
+      "file": "icons/night-courier.png",
+      "caption": "Package icon"
+    }
+  ],
+  "links": [
+    {
+      "label": "Package source",
+      "url": "https://github.com/bloodchild8906/card-engine-marketplace/blob/main/templates/night-courier.cengine-project"
+    },
+    {
+      "label": "Read the tabletop exercise",
+      "url": "https://github.com/bloodchild8906/card-engine-marketplace/blob/main/docs/playtests.md#night-courier"
+    }
+  ]
+}

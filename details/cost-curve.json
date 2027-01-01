@@ -1,0 +1,24 @@
+{
+  "format": "cengine-item-details-v1",
+  "about": "Compare the distribution of card costs across decks.\n\nEach card copy contributes to its deck’s cost distribution. Missing costs and unresolved IDs appear as Unknown, so you can review the input before comparing deck curves.\n\nWhat it includes:\n• Copy-weighted cost groups\n• Per-deck distribution\n• Unknown-cost category\n\nGetting started:\nRun from Marketplace → Installed in an open project. Save changes, then refresh the report. The files and reports contain your project data; review what you share.",
+  "screenshots": [
+    {
+      "file": "previews/cost-curve-cover.png",
+      "caption": "Package cover artwork"
+    },
+    {
+      "file": "icons/cost-curve.png",
+      "caption": "Package icon"
+    }
+  ],
+  "links": [
+    {
+      "label": "Package source",
+      "url": "https://github.com/bloodchild8906/card-engine-marketplace/blob/main/plugins/cost-curve.cengine-plugin"
+    },
+    {
+      "label": "Project tools handbook",
+      "url": "https://github.com/bloodchild8906/card-engine-marketplace/blob/main/docs/tools.md"
+    }
+  ]
+}

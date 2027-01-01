@@ -54,6 +54,11 @@ def pack(kind,name,description,tags,payload):
         if key=='copper-table':row['author']='Card Engine Studio'
         row['preview']='previews/'+key+'-screens.jpg'
     if kind=='plugin': row['permissions']=payload['permissions']
+    # Preserve approved catalogue presentation on rebuilds of the same version.
+    prior=items.get(key,{})
+    if prior.get('version')==row['version'] and prior.get('preview','').endswith('-cover.png'):
+        row['preview']=prior['preview']
+        row['description']=prior['description']
     items[key]=row
 
 for name,desc,cols,empty in [

@@ -1,0 +1,24 @@
+{
+  "format": "cengine-item-details-v1",
+  "about": "Measure how similar two deck lists actually are.\n\nEach pair uses copy-weighted Jaccard similarity: the shared minimum counts are divided by the union of maximum counts. Higher percentages indicate greater similarity, not necessarily equivalent strategy.\n\nWhat it includes:\n• Pairwise deck ranking\n• Copy-weighted similarity\n• Redundancy review\n\nGetting started:\nRun from Marketplace → Installed in an open project. Save changes, then refresh the report. The files and reports contain your project data; review what you share.",
+  "screenshots": [
+    {
+      "file": "previews/deck-distance-cover.png",
+      "caption": "Package cover artwork"
+    },
+    {
+      "file": "icons/deck-distance.png",
+      "caption": "Package icon"
+    }
+  ],
+  "links": [
+    {
+      "label": "Package source",
+      "url": "https://github.com/bloodchild8906/card-engine-marketplace/blob/main/plugins/deck-distance.cengine-plugin"
+    },
+    {
+      "label": "Project tools handbook",
+      "url": "https://github.com/bloodchild8906/card-engine-marketplace/blob/main/docs/tools.md"
+    }
+  ]
+}

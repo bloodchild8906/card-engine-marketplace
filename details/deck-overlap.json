@@ -1,0 +1,24 @@
+{
+  "format": "cengine-item-details-v1",
+  "about": "Identify the cards shared across multiple decks.\n\nEach shared card lists the other decks using the same stable ID. Matching names with different IDs remain separate. Use it to understand common cards before changing a deck or ordering physical stock.\n\nWhat it includes:\n• Shared card IDs\n• Cross-deck references\n• Printable CSV report\n\nGetting started:\nRun from Marketplace → Installed in an open project. Save changes, then refresh the report. The files and reports contain your project data; review what you share.",
+  "screenshots": [
+    {
+      "file": "previews/deck-overlap-cover.png",
+      "caption": "Package cover artwork"
+    },
+    {
+      "file": "icons/deck-overlap.png",
+      "caption": "Package icon"
+    }
+  ],
+  "links": [
+    {
+      "label": "Package source",
+      "url": "https://github.com/bloodchild8906/card-engine-marketplace/blob/main/plugins/deck-overlap.cengine-plugin"
+    },
+    {
+      "label": "Project tools handbook",
+      "url": "https://github.com/bloodchild8906/card-engine-marketplace/blob/main/docs/tools.md"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "format": "cengine-item-details-v1",
+  "about": "Capture neighbours on a compact three-by-three board.\n\nEach of two players places five cards onto the grid. Higher sides capture adjacent cards. This bundled reference demonstrates positional card play and comparison-based capture rules.\n\nWhat it includes:\n• Two players\n• 3 × 3 grid\n• Higher-side capture\n\nGetting started:\nInstall through Marketplace, then choose the template from New Project. Give your project a unique name and folder; your new copy remains separate from the installed template.",
+  "screenshots": [
+    {
+      "file": "previews/triad-duel-cover.png",
+      "caption": "Package cover artwork"
+    },
+    {
+      "file": "icons/triad-duel.png",
+      "caption": "Package icon"
+    }
+  ],
+  "links": [
+    {
+      "label": "Package source",
+      "url": "https://github.com/bloodchild8906/card-engine-marketplace/blob/main/templates/triad-duel.cengine-project"
+    }
+  ]
+}

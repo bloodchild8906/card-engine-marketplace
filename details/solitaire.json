@@ -1,0 +1,20 @@
+{
+  "format": "cengine-item-details-v1",
+  "about": "Explore a Klondike patience reference project.\n\nThe bundled single-player game uses server-dealt cards, checks each move and conceals face-down cards. It offers a reference for card movement, hidden information and move validation.\n\nWhat it includes:\n• One player\n• Server-dealt cards\n• Move and visibility checks\n\nGetting started:\nInstall through Marketplace, then choose the template from New Project. Give your project a unique name and folder; your new copy remains separate from the installed template.",
+  "screenshots": [
+    {
+      "file": "previews/solitaire-cover.png",
+      "caption": "Package cover artwork"
+    },
+    {
+      "file": "icons/solitaire.png",
+      "caption": "Package icon"
+    }
+  ],
+  "links": [
+    {
+      "label": "Package source",
+      "url": "https://github.com/bloodchild8906/card-engine-marketplace/blob/main/templates/solitaire.cengine-project"
+    }
+  ]
+}

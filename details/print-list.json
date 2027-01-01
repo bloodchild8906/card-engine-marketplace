@@ -1,0 +1,24 @@
+{
+  "format": "cengine-item-details-v1",
+  "about": "Plan quantities and identify unused cards.\n\nCopies are summed across every deck as if all decks need physical stock simultaneously. Unused cards are flagged for review. Check shared cards separately if a common collection is reused between games.\n\nWhat it includes:\n• Total required copies\n• Unused card report\n• Print preparation CSV\n\nGetting started:\nRun from Marketplace → Installed in an open project. Save changes, then refresh the report. The files and reports contain your project data; review what you share.",
+  "screenshots": [
+    {
+      "file": "previews/print-list-cover.png",
+      "caption": "Package cover artwork"
+    },
+    {
+      "file": "icons/print-list.png",
+      "caption": "Package icon"
+    }
+  ],
+  "links": [
+    {
+      "label": "Package source",
+      "url": "https://github.com/bloodchild8906/card-engine-marketplace/blob/main/plugins/print-list.cengine-plugin"
+    },
+    {
+      "label": "Project tools handbook",
+      "url": "https://github.com/bloodchild8906/card-engine-marketplace/blob/main/docs/tools.md"
+    }
+  ]
+}

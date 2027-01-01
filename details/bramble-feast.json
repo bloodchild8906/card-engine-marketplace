@@ -1,0 +1,24 @@
+{
+  "format": "cengine-item-details-v1",
+  "about": "Assemble fruit and spice pairs under a budget.\n\nThis starter contains eight original card records, two layouts and two 12-card decks. The layouts display Cost and Flavor. It is designed for a manual tabletop exercise; author boards, automation and victory rules yourself if you want executable play.\n\nWhat it includes:\n• Fruit and Spice decks\n• Cost and Flavor values\n• 8 card records · 2 layouts · 2 × 12 cards\n\nManual tabletop exercise:\nShuffle the two decks together, reveal six cards, then alternate buying ingredients with a personal budget of eight. Score Flavor with three extra points for each fruit-and-spice pair.\n\nGetting started:\nInstall the template, then use New Project to create a separate copy. The tabletop exercise is supplied in the repository and is not automatically implemented as game logic.",
+  "screenshots": [
+    {
+      "file": "previews/bramble-feast-cover.png",
+      "caption": "Package cover artwork"
+    },
+    {
+      "file": "icons/bramble-feast.png",
+      "caption": "Package icon"
+    }
+  ],
+  "links": [
+    {
+      "label": "Package source",
+      "url": "https://github.com/bloodchild8906/card-engine-marketplace/blob/main/templates/bramble-feast.cengine-project"
+    },
+    {
+      "label": "Read the tabletop exercise",
+      "url": "https://github.com/bloodchild8906/card-engine-marketplace/blob/main/docs/playtests.md#bramble-feast"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "format": "cengine-item-details-v1",
+  "about": "Explore a working example of connected project components.\n\nInspect how the board, turn rules and the two initial decks are connected. Use a separate copy to edit rules or cards while retaining the bundled original as a reference.\n\nWhat it includes:\n• Two seats\n• Authored board and turn rules\n• Two starter decks\n\nGetting started:\nInstall through Marketplace, then choose the template from New Project. Give your project a unique name and folder; your new copy remains separate from the installed template.",
+  "screenshots": [
+    {
+      "file": "previews/sample-project-cover.png",
+      "caption": "Package cover artwork"
+    },
+    {
+      "file": "icons/sample-project.png",
+      "caption": "Package icon"
+    }
+  ],
+  "links": [
+    {
+      "label": "Package source",
+      "url": "https://github.com/bloodchild8906/card-engine-marketplace/blob/main/templates/sample-project.cengine-project"
+    }
+  ]
+}

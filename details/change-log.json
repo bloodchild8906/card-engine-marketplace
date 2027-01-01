@@ -1,0 +1,24 @@
+{
+  "format": "cengine-item-details-v1",
+  "about": "See which card data changed during an editing session.\n\nOpen the tool before editing and retain its initial snapshot. After saving, refresh to compare values, card types and ability data. Each difference occupies a row. The baseline is lost on close; deck and layout edits are not tracked.\n\nWhat it includes:\n• Card-level changes\n• Session snapshot comparison\n• CSV export\n\nGetting started:\nRun from Marketplace → Installed in an open project. Save changes, then refresh the report. The files and reports contain your project data; review what you share.",
+  "screenshots": [
+    {
+      "file": "previews/change-log-cover.png",
+      "caption": "Package cover artwork"
+    },
+    {
+      "file": "icons/change-log.png",
+      "caption": "Package icon"
+    }
+  ],
+  "links": [
+    {
+      "label": "Package source",
+      "url": "https://github.com/bloodchild8906/card-engine-marketplace/blob/main/plugins/change-log.cengine-plugin"
+    },
+    {
+      "label": "Project tools handbook",
+      "url": "https://github.com/bloodchild8906/card-engine-marketplace/blob/main/docs/tools.md"
+    }
+  ]
+}
